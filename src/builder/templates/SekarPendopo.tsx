@@ -26,6 +26,7 @@ import { defaultSekarPendopoProps, type SekarPendopoProps } from "./SekarPendopo
 import { SekarScene, SekarBotanicalAccent } from "./SekarScene";
 import { SEKAR_OPENING, isBuiltInSekarScene } from "./SekarScene.data";
 import "./SekarPendopo.css";
+import { useSekarMotion } from "./SekarMotion";
 
 const safe = (url?: string) =>
   url && (/^https?:\/\//i.test(url) || /^\/(?!\/)/.test(url)) ? url : undefined;
@@ -147,6 +148,7 @@ export function SekarPendopo({
   const markReady = useCallback(() => setSceneReady(true), []);
   const open = view ? view === "content" : opened;
   const go = useBotanicalScroll(root, true, open);
+  useSekarMotion(root, open && !editing && !reduced);
   const gallery = p.gallery.filter((src) => !!safe(src)),
     accounts = p.accounts.filter((a) => a.bank && a.number);
   const hasGuestSection =
@@ -220,12 +222,8 @@ export function SekarPendopo({
     }
   };
   const foliage = <SekarBotanicalAccent />;
-  const reveal = {
-    initial: reduced || editing ? (false as const) : { opacity: 0, y: 24 },
-    whileInView: { opacity: 1, y: 0 },
-    viewport: { root, once: true, amount: 0.08 },
-    transition: { duration: reduced ? 0 : 0.85, ease: "easeOut" as const },
-  };
+  // Individual choreography replaces the former identical section fade.
+  const reveal = { initial: false as const };
   return (
     <div
       ref={root}
@@ -651,7 +649,11 @@ export function SekarPendopo({
               <SekarScene image={gallery[photo]} />
             </div>
           ) : (
-            <img src={gallery[photo]} alt={`Foto ${photo + 1} dari ${gallery.length}`} />
+            <img
+              key={gallery[photo]}
+              src={gallery[photo]}
+              alt={`Foto ${photo + 1} dari ${gallery.length}`}
+            />
           ))}
         <div className="sp-lightbox-controls">
           <button

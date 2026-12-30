@@ -1,0 +1,381 @@
+/* Chapter choreography. Decorative loops live on children so entrance transforms never
+   override the flower composition, portrait crop, scene camera or native scrolling. */
+.sp-invitation [data-sp-motion] {
+  --sp-motion-duration: 900ms;
+  --sp-motion-name: sp-m-rise;
+}
+.sp-invitation [data-sp-motion]:not([data-sp-visible="true"]) {
+  opacity: 0;
+}
+.sp-invitation [data-sp-motion][data-sp-visible="true"] {
+  animation: var(--sp-motion-name) var(--sp-motion-duration) cubic-bezier(0.2, 0.65, 0.22, 1)
+    var(--sp-motion-delay, 0ms) both;
+}
+.sp-invitation [data-sp-motion="tracking"] {
+  --sp-motion-name: sp-m-tracking;
+  --sp-motion-duration: 1050ms;
+}
+.sp-invitation [data-sp-motion="curtain"] {
+  --sp-motion-name: sp-m-curtain;
+  --sp-motion-duration: 1250ms;
+}
+.sp-invitation [data-sp-motion="ink"] {
+  --sp-motion-name: sp-m-ink;
+  --sp-motion-duration: 1100ms;
+}
+.sp-invitation [data-sp-motion="focus"] {
+  --sp-motion-name: sp-m-focus;
+  --sp-motion-duration: 1150ms;
+}
+.sp-invitation [data-sp-motion="weave-left"] {
+  --sp-motion-name: sp-m-left;
+}
+.sp-invitation [data-sp-motion="weave-right"] {
+  --sp-motion-name: sp-m-right;
+}
+.sp-invitation [data-sp-motion="arch"] {
+  --sp-motion-name: sp-m-arch;
+  --sp-motion-duration: 1450ms;
+}
+.sp-invitation [data-sp-motion="capsule-left"] {
+  --sp-motion-name: sp-m-capsule-left;
+  --sp-motion-duration: 1250ms;
+}
+.sp-invitation [data-sp-motion="capsule-right"] {
+  --sp-motion-name: sp-m-capsule-right;
+  --sp-motion-duration: 1250ms;
+}
+.sp-invitation [data-sp-motion="shutter-left"] {
+  --sp-motion-name: sp-m-shutter-left;
+  --sp-motion-duration: 1300ms;
+}
+.sp-invitation [data-sp-motion="shutter-right"] {
+  --sp-motion-name: sp-m-shutter-right;
+  --sp-motion-duration: 1300ms;
+}
+.sp-invitation [data-sp-motion="unfold"] {
+  --sp-motion-name: sp-m-unfold;
+  --sp-motion-duration: 1150ms;
+}
+.sp-invitation [data-sp-motion="bloom"] {
+  --sp-motion-name: sp-m-bloom;
+  --sp-motion-duration: 1200ms;
+}
+.sp-invitation [data-sp-motion="ornament"] {
+  --sp-motion-name: sp-m-ornament;
+  --sp-motion-duration: 1500ms;
+}
+.sp-invitation [data-sp-motion="line"] {
+  --sp-motion-name: sp-m-line;
+  transform-origin: center;
+}
+.sp-invitation [data-sp-motion="draw"] {
+  --sp-motion-name: sp-m-ornament;
+}
+.sp-invitation .sp-gunungan[data-sp-motion="draw"] path {
+  stroke-dasharray: 1;
+}
+.sp-invitation .sp-gunungan[data-sp-motion="draw"]:not([data-sp-visible="true"]) path {
+  stroke-dashoffset: 1;
+}
+.sp-invitation .sp-gunungan[data-sp-motion="draw"][data-sp-visible="true"] path {
+  animation: sp-m-draw 1800ms cubic-bezier(0.33, 0, 0.2, 1) both;
+}
+.sp-invitation .sp-gunungan[data-sp-visible="true"] path:nth-child(2) {
+  animation-delay: 130ms;
+}
+.sp-invitation .sp-gunungan[data-sp-visible="true"] path:nth-child(3) {
+  animation-delay: 260ms;
+}
+.sp-invitation .sp-gunungan[data-sp-visible="true"] path:nth-child(4) {
+  animation-delay: 390ms;
+}
+/* Keep existing ambient foliage sway after its entrance, on a separate transform property. */
+.sp-invitation .sp-foliage[data-sp-visible="true"] {
+  animation:
+    sp-m-foliage-enter 1500ms ease-out both,
+    sp-m-foliage 12s ease-in-out 1500ms infinite alternate;
+}
+.sp-invitation .sp-story article[data-sp-visible="true"] .sp-story-dot {
+  box-shadow: 0 0 0 5px #a3804c12;
+  transition: box-shadow 800ms ease;
+}
+.sp-invitation .sp-nav button {
+  transition:
+    background-color 350ms ease,
+    color 350ms ease,
+    transform 250ms ease;
+}
+.sp-invitation .sp-nav button:active {
+  transform: translateY(2px);
+}
+.sp-invitation .sp-text-button svg,
+.sp-invitation .sp-map-link svg,
+.sp-invitation .sp-album-grid > button > span svg {
+  transition: transform 350ms ease;
+}
+@media (hover: hover) {
+  .sp-invitation .sp-text-button:hover svg,
+  .sp-invitation .sp-map-link:hover svg {
+    transform: translate(2px, -2px);
+  }
+  .sp-invitation .sp-album-grid > button:hover > span svg {
+    transform: translate(3px, -3px);
+  }
+}
+.sp-invitation .sp-lightbox[open] {
+  animation: sp-m-unfold 450ms cubic-bezier(0.2, 0.65, 0.22, 1) both;
+}
+.sp-invitation .sp-lightbox[open]::backdrop {
+  animation: sp-m-backdrop 350ms ease both;
+}
+@keyframes sp-m-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes sp-m-tracking {
+  from {
+    opacity: 0;
+    letter-spacing: 0.42em;
+    translate: 0 6px;
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0.22em;
+    translate: none;
+  }
+}
+@keyframes sp-m-curtain {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    translate: 0 18px;
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+    translate: none;
+  }
+}
+@keyframes sp-m-ink {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+  }
+}
+@keyframes sp-m-focus {
+  from {
+    opacity: 0;
+    filter: blur(3px);
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: none;
+  }
+}
+@keyframes sp-m-left {
+  from {
+    opacity: 0;
+    transform: translateX(-26px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes sp-m-right {
+  from {
+    opacity: 0;
+    transform: translateX(26px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes sp-m-arch {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0 round 48% 48% 0 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 round 48% 48% 0 0);
+  }
+}
+@keyframes sp-m-capsule-left {
+  from {
+    opacity: 0;
+    transform: perspective(1000px) rotateY(6deg) translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes sp-m-capsule-right {
+  from {
+    opacity: 0;
+    transform: perspective(1000px) rotateY(-6deg) translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes sp-m-shutter-left {
+  from {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+  }
+}
+@keyframes sp-m-shutter-right {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 0 100%);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+  }
+}
+@keyframes sp-m-unfold {
+  from {
+    opacity: 0;
+    clip-path: inset(12% 0 12% 0);
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0);
+    transform: none;
+  }
+}
+@keyframes sp-m-bloom {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+    filter: blur(2px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: blur(0);
+  }
+}
+@keyframes sp-m-ornament {
+  from {
+    opacity: 0;
+    scale: 0.96;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes sp-m-line {
+  from {
+    opacity: 0;
+    scale: 0.2 1;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes sp-m-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes sp-m-foliage {
+  from {
+    rotate: -2deg;
+  }
+  to {
+    rotate: 2deg;
+  }
+}
+@keyframes sp-m-backdrop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (max-width: 700px) {
+  .sp-invitation [data-sp-motion] {
+    --sp-motion-duration: 900ms;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-invitation [data-sp-motion],
+  .sp-invitation [data-sp-motion] *,
+  .sp-invitation .sp-lightbox[open],
+  .sp-invitation .sp-lightbox[open]::backdrop {
+    opacity: 1 !important;
+    animation: none !important;
+    transform: none !important;
+    translate: none !important;
+    scale: none !important;
+    clip-path: none !important;
+    filter: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}
+
+@keyframes sp-m-foliage-enter {
+  from {
+    opacity: 0;
+    scale: 0.96;
+  }
+  to {
+    opacity: 0.4;
+    scale: 1;
+  }
+}
+/* The gate keeps its existing camera choreography; the typography gets its own beats. */
+@media (prefers-reduced-motion: no-preference) {
+  .sp-invitation:not(.sp-editing) .sp-cover-title > .sp-eyebrow {
+    animation: sp-m-tracking 1100ms 300ms both;
+  }
+  .sp-invitation:not(.sp-editing) .sp-cover-title > h1 {
+    animation: sp-m-curtain 1350ms 500ms both;
+  }
+  .sp-invitation:not(.sp-editing) .sp-cover-title > .sp-date {
+    animation: sp-m-rise 1000ms 1000ms both;
+  }
+  .sp-invitation:not(.sp-editing) .sp-cover-title .sp-gunungan path {
+    stroke-dasharray: 1;
+    animation: sp-m-draw 1600ms 500ms both;
+  }
+  .sp-invitation:not(.sp-editing) .sp-cover-guest > .sp-guest-name {
+    animation: sp-m-ink 1150ms 1000ms both;
+  }
+  .sp-invitation:not(.sp-editing) .sp-cover-guest > button {
+    animation: sp-m-unfold 950ms 1250ms both;
+  }
+  .sp-invitation .sp-lightbox[open] > img {
+    animation: sp-m-focus 500ms ease-out both;
+  }
+}
