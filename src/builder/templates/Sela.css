@@ -1,0 +1,824 @@
+.sela {
+  --paper: #f2f0e9;
+  --line: rgba(242, 240, 233, 0.25);
+  font-family: Manrope, sans-serif;
+  color: var(--paper);
+  background: #121312;
+  height: 100dvh;
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+  isolation: isolate;
+  scrollbar-width: thin;
+  scrollbar-color: #777 #181818;
+}
+.sela-editing {
+  height: 100%;
+  min-height: 400px;
+}
+.sela * {
+  box-sizing: border-box;
+}
+.sela button,
+.sela a {
+  color: inherit;
+}
+.sela button {
+  cursor: pointer;
+}
+.sela button:focus-visible,
+.sela a:focus-visible {
+  outline: 2px solid var(--paper);
+  outline-offset: 6px;
+}
+.sela h1,
+.sela h2,
+.sela h3,
+.sela p,
+.sela figure {
+  margin: 0;
+}
+.sela h1,
+.sela h2,
+.sela blockquote {
+  font-family: Italiana, Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+.sela h1 {
+  font-size: clamp(78px, 10.7vw, 168px);
+  line-height: 0.88;
+}
+.sela h1 i,
+.sela h2 i {
+  display: block;
+  font-style: normal;
+}
+.sela h2 {
+  font-size: clamp(54px, 7vw, 108px);
+  line-height: 1.02;
+}
+.sela p {
+  font-size: 14px;
+  line-height: 1.9;
+}
+.sela-label,
+.sela-running,
+.sela-folio,
+.sela-vertical {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  line-height: 1.8;
+  text-transform: uppercase;
+}
+.sela-scene {
+  position: relative;
+  isolation: isolate;
+  min-height: 100svh;
+  overflow: hidden;
+  padding: clamp(80px, 9vw, 140px) clamp(28px, 7vw, 116px) 120px;
+}
+.sela-background {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  overflow: hidden;
+}
+.sela-background img {
+  width: 100%;
+  height: calc(100% + 150px);
+  position: absolute;
+  top: -75px;
+  object-fit: cover;
+  filter: grayscale(1);
+  transform: translateY(var(--drift, 0));
+  will-change: transform;
+}
+.sela-background span {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(9, 12, 11, 0.69), rgba(10, 12, 11, 0.05) 80%),
+    linear-gradient(0deg, rgba(9, 11, 10, 0.68), transparent 70%);
+}
+.sela-running {
+  position: absolute;
+  top: 28px;
+  left: clamp(28px, 5vw, 80px);
+  right: clamp(28px, 5vw, 80px);
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 17px;
+  gap: 18px;
+}
+.sela-cover,
+.sela-hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 100svh;
+  padding-top: 140px;
+}
+.sela-cover-title {
+  margin-block: auto;
+  padding-top: 20px;
+}
+.sela-cover-title h1 {
+  margin: 24px 0;
+}
+.sela-cover-title > p {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+.sela-cover-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+  gap: 24px;
+}
+.sela-cover-bottom p {
+  font-size: 20px;
+  margin-top: 7px;
+}
+.sela-cover-bottom button {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  background: var(--paper);
+  color: #202220;
+  padding: 18px 24px;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  border: 0;
+}
+.sela-cover-bottom button:hover {
+  background: #fff;
+}
+.sela-hero-copy h1 {
+  margin: 25px 0 38px;
+}
+.sela-hero-copy {
+  max-width: 820px;
+}
+.sela-hero-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+  max-width: 500px;
+}
+.sela-hero-line button {
+  background: transparent;
+  border: 1px solid var(--line);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.sela-hero-line p {
+  font-size: 11px;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+}
+.sela-vertical {
+  position: absolute;
+  right: 32px;
+  top: 45%;
+  writing-mode: vertical-rl;
+  opacity: 0.8;
+}
+.sela-intro {
+  display: flex;
+  align-items: center;
+  min-height: 92svh;
+}
+.sela-intro .sela-background span {
+  background: linear-gradient(90deg, #111c, transparent), linear-gradient(0deg, #1118, #1112);
+}
+.sela-quote {
+  max-width: 670px;
+}
+.sela blockquote {
+  font-size: clamp(40px, 5vw, 76px);
+  line-height: 1.15;
+  margin: 35px 0;
+}
+.sela-quote p {
+  max-width: 430px;
+  color: #deded8;
+}
+.sela-quote small {
+  display: block;
+  margin-top: 18px;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+.sela-folio {
+  position: absolute;
+  bottom: 35px;
+  left: 7vw;
+}
+.sela-person {
+  display: flex;
+  align-items: flex-end;
+  min-height: 100svh;
+}
+.sela-person .sela-background img {
+  object-position: 70% 35%;
+}
+.sela-person .sela-background span {
+  background:
+    linear-gradient(90deg, #101211e8, transparent 80%),
+    linear-gradient(0deg, #101211a0, transparent);
+}
+.sela-person-copy {
+  max-width: 420px;
+}
+.sela-person h2 {
+  margin: 28px 0 20px;
+  font-size: clamp(80px, 11vw, 160px);
+}
+.sela-person h3 {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.sela-person p {
+  white-space: pre-line;
+  margin-top: 22px;
+  color: #dbdcd7;
+}
+.sela-person.person-1 {
+  justify-content: flex-end;
+}
+.person-1 .sela-background img {
+  object-position: 30% 35%;
+}
+.person-1 .sela-background span {
+  background:
+    linear-gradient(270deg, #101211e8, transparent 80%),
+    linear-gradient(0deg, #101211a0, transparent);
+}
+.sela-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10%;
+  padding-block: 140px;
+}
+.sela-story .sela-background span {
+  background: #101211db;
+}
+.sela-story-head h2 {
+  font-size: clamp(40px, 5vw, 74px);
+  margin-top: 24px;
+}
+.sela-story-list article {
+  padding: 32px 0 40px;
+  border-top: 1px solid var(--line);
+}
+.sela-story-list article:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+.sela-story-list h3 {
+  font-family: Italiana, serif;
+  font-size: 34px;
+  font-weight: 400;
+  margin: 17px 0;
+}
+.sela-story-list p {
+  color: #d0d1cc;
+}
+.sela-events {
+  padding-block: 120px;
+}
+.sela-events .sela-background span {
+  background: #101211da;
+}
+.sela-events h2,
+.sela-album h2,
+.sela-wishes h2 {
+  margin: 22px 0 26px;
+}
+.sela-events header > p {
+  font-size: 17px;
+}
+.sela-events header > small {
+  display: block;
+  margin-top: 12px;
+  color: #d7d7d0;
+}
+.sela-event-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  margin-top: 60px;
+}
+.sela-event-grid article {
+  border-top: 1px solid var(--line);
+  padding: 30px 0;
+}
+.sela-event-grid h3 {
+  font-family: Italiana, serif;
+  font-size: 42px;
+  font-weight: 400;
+  margin: 24px 0;
+}
+.sela-event-grid h4 {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 26px 0 4px;
+}
+.sela-event-grid p {
+  max-width: 420px;
+}
+.sela-event-grid a,
+.sela-event-grid button,
+.sela-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  padding: 12px 0;
+  background: none;
+  font-size: 12px;
+  text-decoration: none;
+  margin-top: 20px;
+}
+.sela-album .sela-background span {
+  background: rgba(239, 237, 230, 0.95);
+}
+.sela-album {
+  color: #1b1e1b;
+  --line: #23282340;
+}
+.sela-album .sela-background img {
+  filter: grayscale(1);
+  opacity: 0.3;
+}
+.sela-album header {
+  margin-bottom: 70px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.sela-album header > .sela-label {
+  grid-column: 1/-1;
+}
+.sela-album header > p {
+  align-self: end;
+  max-width: 290px;
+  padding-bottom: 30px;
+  justify-self: end;
+}
+.sela-collage {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 70px 7%;
+  align-items: start;
+}
+.sela-collage button {
+  border: 0;
+  background: transparent;
+  padding: 0;
+  text-align: left;
+  overflow: hidden;
+}
+.sela-collage button:nth-child(2n) {
+  margin-top: 120px;
+}
+.sela-collage img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  filter: grayscale(1);
+  transition: transform 0.8s;
+}
+.sela-collage button:nth-child(3n) img {
+  aspect-ratio: 5/4;
+}
+.sela-collage button:hover img {
+  transform: scale(1.025);
+}
+.sela-collage span {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+}
+.sela-wishes .sela-background span {
+  background: #101211e8;
+}
+.sela-wishes {
+  padding-block: 120px;
+}
+.sela-preview-note {
+  max-width: 480px;
+  color: #bcbfb9;
+}
+.sela-wish-list {
+  list-style: none;
+  margin: 50px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.sela-wish-list li {
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+}
+.sela-wish-list p {
+  margin-top: 18px;
+  color: #dddeda;
+}
+.sela #guest-actions {
+  position: relative;
+  color: #1a1d1a;
+  background: var(--paper);
+  border-radius: 0;
+  padding: clamp(20px, 4vw, 48px);
+  margin-top: 45px;
+  max-width: 900px;
+}
+.sela #guest-actions input,
+.sela #guest-actions textarea,
+.sela #guest-actions select {
+  color: #1a1d1a;
+}
+.sela-gifts .sela-background span {
+  background: #101211e0;
+}
+.sela-gifts > p {
+  margin-top: 30px;
+}
+.sela-end {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  min-height: 90svh;
+}
+.sela-end .sela-background span {
+  background: #101211aa;
+}
+.sela-end h2 {
+  margin: 45px 0;
+  font-size: clamp(70px, 10vw, 150px);
+}
+.sela-end small {
+  display: block;
+  margin-top: 55px;
+  opacity: 0.6;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.sela-nav {
+  position: sticky;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 20;
+  margin: -84px auto 22px;
+  background: rgba(20, 23, 21, 0.85);
+  backdrop-filter: blur(18px);
+  border: 1px solid #ffffff35;
+  border-radius: 100px;
+  width: max-content;
+  max-width: calc(100% - 28px);
+  display: flex;
+  padding: 5px;
+  box-shadow: 0 10px 30px #0003;
+}
+.sela-nav button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 99px;
+  background: none;
+  padding: 13px 18px;
+  color: #f2f0e9;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+.sela-nav button[aria-current="location"] {
+  background: var(--paper);
+  color: #1a1c1a;
+}
+.sela-nav button:hover:not([aria-current]) {
+  background: #ffffff15;
+}
+.sela-music {
+  position: sticky;
+  bottom: 100px;
+  margin: -150px 22px 110px auto;
+  z-index: 25;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #ffffff40;
+  border-radius: 50%;
+  background: #1a1d1a;
+  color: var(--paper);
+}
+.sela-notice {
+  position: sticky;
+  bottom: 100px;
+  margin: -160px auto 110px;
+  background: #f2f0e9;
+  color: #161916;
+  padding: 15px 22px;
+  width: max-content;
+  max-width: 85%;
+  z-index: 35;
+}
+.sela-lightbox {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(95vw, 1100px);
+  height: min(92dvh, 1000px);
+  border: 1px solid #ffffff30;
+  background: #151815;
+  color: #f2f0e9;
+  padding: 28px;
+  z-index: 100;
+}
+.sela-lightbox::backdrop {
+  background: #000d;
+  backdrop-filter: blur(10px);
+}
+.sela-lightbox > img {
+  width: 100%;
+  height: calc(100% - 90px);
+  object-fit: contain;
+}
+.sela-close {
+  display: block;
+  margin-left: auto;
+  background: none;
+  border: 0;
+  padding: 0 0 18px;
+}
+.sela-lightbox > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin-top: 15px;
+}
+.sela-lightbox > div button {
+  background: none;
+  border: 0;
+  padding: 8px;
+}
+@media (max-width: 760px) {
+  .sela h1 {
+    font-size: clamp(72px, 20vw, 116px);
+  }
+  .sela-cover,
+  .sela-hero {
+    padding: 140px 28px 110px;
+    min-height: 100svh;
+  }
+  .sela-cover .sela-background img,
+  .sela-hero .sela-background img {
+    object-position: 57% center;
+  }
+  .sela-cover .sela-background span,
+  .sela-hero .sela-background span {
+    background:
+      linear-gradient(0deg, #101211e8, transparent 90%),
+      linear-gradient(90deg, #10121150, transparent);
+  }
+  .sela-running {
+    font-size: 8px;
+    letter-spacing: 0.14em;
+    top: 24px;
+  }
+  .sela-cover-title {
+    padding-top: 100px;
+  }
+  .sela-cover-bottom {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 22px;
+  }
+  .sela-cover-bottom button {
+    justify-content: space-between;
+  }
+  .sela-cover {
+    padding-bottom: 30px;
+  }
+  .sela-cover-bottom p {
+    font-size: 17px;
+  }
+  .sela-cover-title > p {
+    font-size: 10px;
+    margin-bottom: 38px;
+  }
+  .sela-label {
+    font-size: 9px;
+    letter-spacing: 0.15em;
+  }
+  .sela-hero-copy > .sela-label {
+    max-width: 200px;
+    display: block;
+  }
+  .sela-hero-copy h1 {
+    margin: 24px 0 30px;
+  }
+  .sela-vertical {
+    display: none;
+  }
+  .sela-intro {
+    min-height: 90svh;
+  }
+  .sela blockquote {
+    font-size: 44px;
+  }
+  .sela-person {
+    min-height: 95svh;
+    padding-bottom: 115px;
+  }
+  .sela-person .sela-background img,
+  .person-1 .sela-background img {
+    object-position: center 30%;
+  }
+  .sela-person .sela-background span,
+  .person-1 .sela-background span {
+    background: linear-gradient(0deg, #101211f0, transparent 85%);
+  }
+  .sela-person h2 {
+    font-size: 85px;
+    margin-top: 20px;
+  }
+  .sela-person h3 {
+    font-size: 14px;
+  }
+  .sela-person p {
+    font-size: 12px;
+    margin-top: 16px;
+  }
+  .sela-person.person-1 {
+    justify-content: flex-start;
+  }
+  .sela-story {
+    display: block;
+    padding-block: 100px;
+  }
+  .sela-story-head h2 {
+    font-size: 44px;
+  }
+  .sela-story-list {
+    margin-top: 55px;
+  }
+  .sela-story-list h3 {
+    font-size: 31px;
+  }
+  .sela-event-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 40px;
+  }
+  .sela-events h2,
+  .sela-wishes h2,
+  .sela-album h2 {
+    font-size: 58px;
+  }
+  .sela-event-grid h3 {
+    font-size: 37px;
+  }
+  .sela-album header {
+    display: block;
+    margin-bottom: 45px;
+  }
+  .sela-album header > p {
+    max-width: 250px;
+    padding: 0;
+  }
+  .sela-collage {
+    gap: 30px 16px;
+    grid-template-columns: 1fr 1fr;
+  }
+  .sela-collage button:nth-child(2n) {
+    margin-top: 65px;
+  }
+  .sela-collage button:first-child {
+    grid-column: 1/-1;
+    margin: 0;
+  }
+  .sela-collage button:first-child img {
+    aspect-ratio: 4/5;
+  }
+  .sela-collage button:nth-child(2) {
+    margin-top: 0;
+  }
+  .sela-collage button:last-child {
+    grid-column: 1/-1;
+    margin-top: 0;
+    width: 78%;
+    justify-self: end;
+  }
+  .sela-wish-list {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .sela-nav button {
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px 17px;
+    font-size: 8px;
+  }
+  .sela-nav {
+    bottom: max(12px, env(safe-area-inset-bottom));
+    margin-bottom: 16px;
+  }
+  .sela-end h2 {
+    font-size: 78px;
+  }
+  .sela-scene {
+    padding-inline: 28px;
+  }
+  .sela-lightbox {
+    padding: 18px;
+  }
+  .sela p {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sela {
+    scroll-behavior: auto;
+  }
+  .sela-background img {
+    transform: none !important;
+    will-change: auto;
+  }
+  .sela * {
+    transition: none !important;
+  }
+}
+.sela {
+  text-align: left;
+}
+.sela .sela-recipient {
+  margin-top: 8px;
+}
+.sela .sela-recipient [data-guest-recipient] {
+  text-align: left;
+}
+.sela .sela-recipient [data-guest-recipient] > div:first-child {
+  display: none;
+}
+.sela .sela-recipient [data-guest-recipient] > div:last-child {
+  font-weight: 400;
+  margin-top: 0;
+}
+@media (min-width: 761px) {
+  .sela-person .sela-background {
+    background: #101211;
+  }
+  .sela-person .sela-background img {
+    width: 62%;
+    height: 100%;
+    top: 0;
+    right: 0;
+    object-position: center 28%;
+  }
+  .person-1 .sela-background img {
+    right: auto;
+    left: 0;
+  }
+  .sela-person .sela-background span {
+    background: linear-gradient(90deg, #101211 30%, #10121170 65%, transparent);
+  }
+  .person-1 .sela-background span {
+    background: linear-gradient(270deg, #101211 30%, #10121170 65%, transparent);
+  }
+}
+@media (max-width: 760px) {
+  .sela-person .sela-background img {
+    height: 100%;
+    top: 0;
+    object-position: center 28%;
+  }
+  .sela-cover .sela-background img,
+  .sela-hero .sela-background img {
+    object-position: center 35%;
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "paper": "Paspor Dua Hati",
+  "negara": "REPUBLIK DUA HATI",
+  "groom": "Raka",
+  "bride": "Alya",
+  "groomFull": "Raka Pramudya",
+  "brideFull": "Alya Safitri",
+  "dayName": "Sabtu",
+  "dateLong": "17 Juli 2027",
+  "targetDate": "2027-07-17T10:00:00+07:00",
+  "kodeSeri": "DH-170727",
+  "visaJenis": "Visa Masuk Resepsi",
+  "visaKet": "Berlaku untuk satu tamu beserta pendamping",
+  "tempat": "Aula Sasana Kriya, Pintu Utara",
+  "alamat": "Jl. Kenari Raya No. 21, Jakarta Timur 13310",
+  "motif": "tiket parkir",
+  "akad": {
+    "jam": "Sabtu, 17 Juli 2027, 08.00 WIB",
+    "tp": "Masjid Jami’ Al-Falah, Jl. Kenari Raya No. 3, Jakarta Timur 13310",
+    "peta": "https://maps.google.com/?q=Masjid+Jami+Al-Falah+Kenari+Jakarta+Timur"
+  },
+  "resepsi": {
+    "jam": "11.00 sampai 14.00 WIB",
+    "peta": "https://maps.google.com/?q=Aula+Sasana+Kriya+Jakarta+Timur"
+  },
+  "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Raka+%26+Alya&dates=20270717T010000Z/20270717T070000Z&location=Aula+Sasana+Kriya%2C+Jakarta+Timur",
+  "rundown": [
+    [
+      "08.00",
+      "Akad nikah"
+    ],
+    [
+      "10.30",
+      "Perjalanan ke aula"
+    ],
+    [
+      "11.00",
+      "Pemeriksaan tamu dan salam"
+    ],
+    [
+      "12.00",
+      "Makan siang"
+    ],
+    [
+      "13.30",
+      "Foto bersama"
+    ]
+  ],
+  "dressNote": "Mohon kenakan busana sopan dalam palet berikut. Hindari putih penuh agar tidak menyaingi mempelai.",
+  "dresscode": [
+    [
+      "#0f4c3a",
+      "Hijau paspor"
+    ],
+    [
+      "#efe9d6",
+      "Krem kertas"
+    ],
+    [
+      "#1a2238",
+      "Biru tinta"
+    ],
+    [
+      "#6b4a35",
+      "Cokelat kopi"
+    ]
+  ],
+  "faq": [
+    [
+      "Apakah tersedia lahan parkir?",
+      "Tersedia. Tiket parkir Anda dapat dicap di meja pemeriksaan tamu."
+    ],
+    [
+      "Bolehkah membawa anak?",
+      "Boleh. Mohon cantumkan jumlah tamu pada formulir permohonan."
+    ],
+    [
+      "Apakah hidangan halal?",
+      "Seluruh hidangan halal."
+    ],
+    [
+      "Sampai pukul berapa acara berlangsung?",
+      "Resepsi berakhir pukul 14.00 WIB."
+    ]
+  ],
+  "wishes": [
+    [
+      "Bu Ratna",
+      "Semoga selalu sepakat soal tempat parkir dan soal lainnya.",
+      1440
+    ],
+    [
+      "Dimas",
+      "Selamat, semoga sakinah, mawaddah, warahmah.",
+      300
+    ],
+    [
+      "Nia",
+      "Doa terbaik untuk kalian berdua.",
+      25
+    ],
+    [
+      "Pak Slamet, petugas parkir",
+      "Akhirnya tiketnya kembali ke pemilik yang sah. Selamat.",
+      4200
+    ],
+    [
+      "Oma Rini",
+      "Jaga rumah tangga seperti menjaga karcis: jangan sampai terselip.",
+      9
+    ]
+  ],
+  "captionMode": "cerita",
+  "modeSlide": false,
+  "gallery": [
+    [
+      "Gerbang parkir Kalimalang, Maret 2019. Alya memeriksa karcis yang baru dikembalikan.",
+      "Foto 1",
+      "/template-media/paspor-dua-hati/photo-3.jpg"
+    ],
+    [
+      "Peron 3 Stasiun Gambir, Oktober 2022. Buku dengan tiket 0417 sudah di tangan Raka.",
+      "Foto 2",
+      "/template-media/paspor-dua-hati/photo-4.jpg"
+    ],
+    [
+      "Ruang tamu Pasar Minggu, Januari 2027. Map plastik di meja belum dibuka.",
+      "Foto 3",
+      "/template-media/paspor-dua-hati/photo-5.jpg"
+    ],
+    [
+      "Kantin kampus, 2019. Dua gelas teh, satu karcis parkir.",
+      "Foto 4",
+      "/template-media/paspor-dua-hati/photo-6.jpg"
+    ],
+    [
+      "Teras rumah Raka, Lebaran 2023. Alya ikut foto keluarga untuk pertama kali.",
+      "Foto 5",
+      "/template-media/paspor-dua-hati/photo-7.jpg"
+    ],
+    [
+      "Halaman Aula Sasana Kriya, Mei 2027. Peninjauan tempat dan uji coba tiket parkir.",
+      "Foto 6",
+      "/template-media/paspor-dua-hati/photo-8.jpg"
+    ]
+  ],
+  "groomParents": "Bapak Hendra Pramudya dan Ibu Sulastri",
+  "brideParents": "Bapak Yusuf Safitri dan Ibu Marlina",
+  "groomPhoto": "/template-media/paspor-dua-hati/photo-9.jpg",
+  "bridePhoto": "/template-media/paspor-dua-hati/photo-10.jpg",
+  "heroPhoto": "",
+  "ayat": "Di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.",
+  "ayatRef": "QS. Ar-Rum: 21",
+  "accounts": [
+    [
+      "Bank Nusantara",
+      "1234567890",
+      "Raka Pramudya"
+    ]
+  ],
+  "giftAddress": "Raka dan Alya, Jl. Kenari Raya No. 21, Jakarta Timur 13310",
+  "musicSrc": "/template-media/paspor-dua-hati/music.mp3",
+  "tutup": "Terima kasih telah singgah. Paspor ini berlaku sepanjang kenangan."
+}

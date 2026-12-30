@@ -1,0 +1,170 @@
+{
+  "guestName": "Tamu Undangan",
+  "coverImage": "/template-media/imported/eb19bcac8a162c02.jpg",
+  "sideImage": "/template-media/imported/eb19bcac8a162c02.jpg",
+  "heroImages": [
+    "/template-media/imported/70f5d154fd95a89d.jpg",
+    "/template-media/imported/eb19bcac8a162c02.jpg",
+    "/template-media/imported/cb6536da7b7aa311.jpg"
+  ],
+  "groom": "Dimas",
+  "bride": "Diani",
+  "groomFull": "Dimas Sagara Adhiyaksa",
+  "brideFull": "Diani Alisha Nadhifa",
+  "groomParents": "Anak pertama dari\nNama Bapak\n& Nama Ibu",
+  "brideParents": "Anak kedua dari\nNama Ayah\n& Nama Ibu",
+  "groomIg": "dimasyaksa",
+  "brideIg": "dianifa",
+  "groomPhoto": "/template-media/imported/cb6536da7b7aa311.jpg",
+  "bridePhoto": "/template-media/imported/38b5f56198eb0a7b.jpg",
+  "dateLong": "28 Februari 2027",
+  "targetDate": "2027-02-28T08:00:00+07:00",
+  "ayat": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri supaya kamu mendapat ketenangan hati dan dijadikan-Nya kasih sayang di antara kamu. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berfikir.",
+  "ayatRef": "QS. Ar-Rum : 21",
+  "quote": "“My heart is stronger now that you're in it.” - The Secret World Of Arrietty",
+  "quoteImage": "/template-media/imported/11d43e41a1d38960.jpg",
+  "stories": [
+    {
+      "chapter": "Chapter 1",
+      "title": "The First Spark",
+      "text": "Semuanya dimulai dari sebuah ketidaksengajaan. Sebuah sapaan singkat atau tatapan mata yang tak sengaja bertemu. Di babak ini, bintang-bintang mulai bergeser, menyusun skenario pertemuan yang nantinya akan mengubah hidup kita selamanya."
+    },
+    {
+      "chapter": "Chapter 2",
+      "title": "The Journey",
+      "text": "Bukan tentang seberapa cepat kita sampai, tapi tentang siapa yang bertahan di samping kita saat badai datang. Di chapter ini, kita belajar tentang kompromi, tawa yang dibagi, dan air mata yang menguatkan."
+    },
+    {
+      "chapter": "Chapter 3",
+      "title": "The Proposal",
+      "text": "Hingga akhirnya, rasa ragu berganti menjadi keyakinan mutlak. Di titik ini, kita memutuskan untuk berhenti mencari dan mulai membangun — sebuah janji suci yang kini telah nyata."
+    }
+  ],
+  "saveTheDateQuote": "“Pernikahan adalah ibadah, dan setiap ibadah bermuara pada cinta-Nya sebagai tujuan. Sudah sewajarnya setiap upaya meraih cinta-Nya dilakukan dengan sukacita.”",
+  "calendarUrl": "https://www.google.com/calendar/render?action=TEMPLATE&text=The+Wedding+of+Diani+%26+Dimas&dates=20270228T080000/20270228T130000",
+  "akad": {
+    "date": "Minggu, 28 Februari 2027",
+    "time": "08.00 - 10.00 WIB",
+    "venue": "Harris Convention Hall",
+    "address": "Jl. Bulevar Bar. No.JA, Marga Mulya, Kec. Bekasi Utara, Kota Bekasi, Jawa Barat 17142",
+    "mapsUrl": "https://maps.app.goo.gl/RFGghA9JKs57ejos6"
+  },
+  "resepsi": {
+    "date": "Minggu, 28 Februari 2027",
+    "time": "11.00 - 13.00 WIB",
+    "venue": "Harris Convention Hall",
+    "address": "Jl. Bulevar Bar. No.JA, Marga Mulya, Kec. Bekasi Utara, Kota Bekasi, Jawa Barat 17142",
+    "mapsUrl": "https://maps.app.goo.gl/RFGghA9JKs57ejos6"
+  },
+  "dresscodeColors": [
+    "#161616",
+    "#6b6b6b",
+    "#b8b2a7",
+    "#e7e1d6",
+    "#ffffff"
+  ],
+  "photoboothUrl": "",
+  "liveStream": {
+    "date": "Minggu, 28 Februari 2027",
+    "time": "08.00 - 13.00 WIB",
+    "url": ""
+  },
+  "wishes": [
+    {
+      "name": "Nanda",
+      "time": "contoh",
+      "text": "Selamat atas langkah barunya. Semoga kalian selalu menjadi versi terbaik dari diri sendiri saat bersama-sama."
+    },
+    {
+      "name": "Keke",
+      "time": "contoh",
+      "text": "Selamat menempuh hidup baru. Semoga cinta kalian menjadi penyejuk hati bagi satu sama lain di kala lelah."
+    },
+    {
+      "name": "Fina & Agam",
+      "time": "contoh",
+      "text": "congratssss bestiee, semoga happy terus!"
+    },
+    {
+      "name": "Ghani & Vita",
+      "time": "contoh",
+      "text": "Selamattt semoga banyak kebahagiaan buat Diani dan Dimas!!"
+    }
+  ],
+  "rsvpEndpoint": "",
+  "gallery": [
+    "/template-media/imported/ba4613272949065c.jpg",
+    "/template-media/imported/fbd1165bb5142671.jpg",
+    "/template-media/imported/70f5d154fd95a89d.jpg",
+    "/template-media/imported/38b5f56198eb0a7b.jpg",
+    "/template-media/imported/cb6536da7b7aa311.jpg",
+    "/template-media/imported/11d43e41a1d38960.jpg"
+  ],
+  "galleryVideoUrl": "",
+  "galleryQuote": "“I was created in time to fill your time, and I use all the time in my life to love you.”",
+  "accounts": [
+    {
+      "bank": "BCA",
+      "number": "572570XXXX",
+      "name": "Dimas Sagara Adhiyaksa"
+    },
+    {
+      "bank": "BSI",
+      "number": "451234567XXXXX",
+      "name": "Diani Alisha Nadhifa"
+    }
+  ],
+  "giftName": "Diani Alisha Nadhifa",
+  "giftAddress": "Summarecon, Cluster Bluebell No. 11, Harapan Mulya, Kec. Medan Satria, Kota Bekasi 17143",
+  "giftWhatsApp": "",
+  "giftRegistry": [
+    {
+      "image": "",
+      "title": "Lemari",
+      "price": "Rp799.000"
+    },
+    {
+      "image": "",
+      "title": "Dispenser",
+      "price": "Rp999.000"
+    },
+    {
+      "image": "",
+      "title": "Handuk",
+      "price": "Rp249.000"
+    }
+  ],
+  "musicSrc": "/template-media/imported/2f14375d17bc185b.mp3",
+  "musicTitle": "Lagu Pengantin",
+  "brand": "Usai Menanti",
+  "monogram": "D & D",
+  "bismillah": "Bismillahirrahmanirrahim",
+  "salam": "Assalamu'alaikum Warahmatullahi Wabarakatuh",
+  "turutMengundang": [
+    "Keluarga Besar Mempelai Pria",
+    "Keluarga Besar Mempelai Wanita"
+  ],
+  "info": [
+    {
+      "title": "Kehadiran",
+      "text": "Mohon hadir 15 menit sebelum acara dimulai."
+    },
+    {
+      "title": "Konfirmasi",
+      "text": "Mohon konfirmasi kehadiran melalui form RSVP di bawah."
+    },
+    {
+      "title": "Hadiah",
+      "text": "Doa restu Anda adalah hadiah terindah bagi kami. Bila ingin berbagi, informasinya ada di bagian Wedding Gift."
+    }
+  ],
+  "maxGuests": 4,
+  "t": {
+    "kepada": "Kepada Yth.",
+    "sampul": "Tanpa mengurangi rasa hormat, kami mengundang anda untuk menghadiri acara pernikahan kami.",
+    "rsvpIntro": "Bagi tamu undangan yang akan hadir, silakan kirimkan konfirmasi kehadiran melalui form berikut.",
+    "syukur": "Thank You For Your Attendance",
+    "syukurIsi": "Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir di hari bahagia kami.",
+    "selesai": "Acara telah berlangsung. Terima kasih atas doa dan kehadiran Anda."
+  }
+}

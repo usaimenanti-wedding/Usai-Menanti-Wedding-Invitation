@@ -1,0 +1,66 @@
+{
+  "groom": "Raka",
+  "bride": "Alya",
+  "groomFull": "Raka Pratama",
+  "brideFull": "Alya Maharani",
+  "groomParents": "Putra dari Bapak Dedi & Ibu Ratna",
+  "brideParents": "Putri dari Bapak Hendra & Ibu Sari",
+  "groomPhoto": "/template-media/garden/asset-2.webp",
+  "bridePhoto": "/template-media/garden/asset-1.webp",
+  "dateLong": "Sabtu, 20 Maret 2027",
+  "targetDate": "2027-03-20T08:00:00+07:00",
+  "stories": [
+    {
+      "chapter": "2019",
+      "title": "Bertemu",
+      "text": "Kami bertemu di sebuah taman kota pada sore yang teduh."
+    },
+    {
+      "chapter": "2022",
+      "title": "Berjanji",
+      "text": "Setelah tiga tahun berjalan beriringan, kami saling berjanji."
+    },
+    {
+      "chapter": "2026",
+      "title": "Melamar",
+      "text": "Di antara bunga musim semi, sebuah pertanyaan dijawab ya."
+    }
+  ],
+  "gallery": [
+    "/template-media/garden/asset-3.webp",
+    "/template-media/garden/asset-4.webp",
+    "/template-media/garden/asset-5.webp",
+    "/template-media/garden/asset-6.webp",
+    "/template-media/garden/asset-7.webp",
+    "/template-media/garden/asset-8.webp"
+  ],
+  "accounts": [
+    {
+      "bank": "BCA",
+      "number": "1234567890",
+      "name": "Alya Maharani"
+    },
+    {
+      "bank": "Mandiri",
+      "number": "9876543210",
+      "name": "Raka Pratama"
+    }
+  ],
+  "musicSrc": "/template-media/garden/asset-67.mp3",
+  "musicTitle": "Aeris — Evening at the Tram Station",
+  "coverImage": "/template-media/garden/asset-20.webp",
+  "akad": {
+    "date": "Sabtu, 20 Maret 2027",
+    "time": "08.00 – 10.00 WIB",
+    "venue": "The Garden Pavilion",
+    "address": "Jl. Dago Asri No. 8, Bandung",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dago%20Asri%20Bandung"
+  },
+  "resepsi": {
+    "date": "Sabtu, 20 Maret 2027",
+    "time": "11.00 – 14.00 WIB",
+    "venue": "The Garden Pavilion",
+    "address": "Jl. Dago Asri No. 8, Bandung",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dago%20Asri%20Bandung"
+  }
+}

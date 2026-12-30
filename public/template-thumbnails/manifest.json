@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "sekar-pendopo",
+    "name": "Sekar Pendopo",
+    "file": "/template-thumbnails/sekar-pendopo-v1.svg",
+    "sources": [
+      "/template-media/sekar-pendopo/pendopo-v1.jpg"
+    ],
+    "theme": "Watercolor Javanese pendopo, ivory and soga, gunungan and jasmine"
+  },
+  {
+    "slug": "hening-antara",
+    "name": "Hening di Antara",
+    "category": "Cinematic",
+    "theme": "Separate solo portrait sessions: ivory niqab in a weathered courtyard, Indonesian groom in olive hills, quiet cinematic film journal.",
+    "file": "/template-thumbnails/hening-di-antara-v2.svg",
+    "sources": [
+      "/template-media/hening-antara/humaira-courtyard-walk-v1.jpg"
+    ]
+  },
+  {
+    "slug": "mekar-cerita",
+    "name": "Mekar Cerita",
+    "category": "Botanical",
+    "theme": "Ivory storybook, peach florals and an arched wedding portrait.",
+    "file": "/template-thumbnails/mekar-cerita-v2.svg",
+    "sources": [
+      "/template-media/taman-cerita/couple-garden-v1.jpg",
+      "/template-media/taman-cerita/corner-foliage-v1.png",
+      "/template-media/taman-cerita/blossoms-clean-v1.png",
+      "/template-media/taman-cerita/bouquet-foliage-v1.png"
+    ]
+  },
+  {
+    "slug": "janji-joglo",
+    "name": "Janji Joglo",
+    "category": "Heritage",
+    "theme": "Blush, terracotta arches, white orchids and traditional Javanese wedding attire.",
+    "file": "/template-thumbnails/janji-joglo-v1.svg",
+    "sources": [
+      "/template-media/joglo/couple-v1.jpg",
+      "/template-media/joglo/orchid-corner-v1.png"
+    ]
+  },
+  {
+    "slug": "sela-monokrom",
+    "name": "Sela Monokrom",
+    "category": "Editorial",
+    "theme": "Black-and-white photography with a restrained editorial masthead.",
+    "file": "/template-thumbnails/sela-monokrom-v1.svg",
+    "sources": [
+      "/template-media/sela/mobile-v1.jpg"
+    ]
+  },
+  {
+    "slug": "janji-satu-tim",
+    "name": "Janji Satu Tim",
+    "category": "Cinematic",
+    "theme": "Persib royal blue, candid jersey photography and elegant wedding typography.",
+    "file": "/template-thumbnails/janji-satu-tim-v1.svg",
+    "sources": [
+      "/template-photos/satu-tim/hero-crest-original-v5.png"
+    ]
+  },
+  {
+    "slug": "rona-ivory",
+    "name": "Rona Ivory",
+    "category": "Editorial",
+    "theme": "Ivory paper, forest-green accents and understated editorial framing.",
+    "file": "/template-thumbnails/rona-ivory-v1.svg",
+    "sources": [
+      "/template-photos/adrian-clara/couple.jpg"
+    ]
+  },
+  {
+    "slug": "laras-abadi",
+    "name": "Laras Abadi",
+    "category": "Luxury",
+    "theme": "Architectural ivory, large fine serif names and contemporary garden photography.",
+    "file": "/template-thumbnails/laras-abadi-v1.svg",
+    "sources": [
+      "/template-media/anindra-raditya/mobile-v1.jpg"
+    ]
+  },
+  {
+    "slug": "rimbun-kasih",
+    "name": "Rimbun Kasih",
+    "category": "Botanical",
+    "theme": "Sage line botanicals, ivory and an arched garden portrait.",
+    "file": "/template-thumbnails/rimbun-kasih-v1.svg",
+    "sources": [
+      "/template-media/botanical/couple-garden-v1.jpg"
+    ]
+  },
+  {
+    "slug": "senja-sinema",
+    "name": "Senja Sinema",
+    "category": "Cinematic",
+    "theme": "Champagne film-poster typography over warm evening wedding photography.",
+    "file": "/template-thumbnails/senja-sinema-v1.svg",
+    "sources": [
+      "/template-media/cinematic-indonesia/couple-portrait-v1.jpg"
+    ]
+  },
+  {
+    "slug": "pusaka-cinta",
+    "name": "Pusaka Cinta",
+    "category": "Heritage",
+    "theme": "Burgundy kawung and a chamfered antique-gold Javanese portrait frame.",
+    "file": "/template-thumbnails/pusaka-cinta-v1.svg",
+    "sources": [
+      "/template-photos/heritage/couple.jpg"
+    ]
+  },
+  {
+    "slug": "sakinah-melayu",
+    "name": "Sakinah Melayu",
+    "category": "Islamic Luxury",
+    "theme": "Deep emerald, pointed Malay arches, white modest wedding attire and fine gold rules.",
+    "file": "/template-thumbnails/sakinah-melayu-v1.svg",
+    "sources": [
+      "/template-photos/islamic-luxury/couple.jpg"
+    ]
+  },
+  {
+    "slug": "ruang-berdua",
+    "name": "Ruang Berdua",
+    "category": "Minimalis",
+    "theme": "Graphic black-and-white design with open space and a clean photographic window.",
+    "file": "/template-thumbnails/ruang-berdua-v1.svg",
+    "sources": [
+      "/template-photos/minimalis/facing.jpg"
+    ]
+  },
+  {
+    "slug": "bingkai-rasa",
+    "name": "Bingkai Rasa",
+    "category": "Cinematic",
+    "theme": "Warm brown photographic album with ivory serif lettering and a fine picture frame.",
+    "file": "/template-thumbnails/bingkai-rasa-v1.svg",
+    "sources": [
+      "/template-media/delia-indonesia/couple-walk-v1.jpg"
+    ]
+  },
+  {
+    "slug": "cahaya-janji",
+    "name": "Cahaya Janji",
+    "category": "Cinematic",
+    "theme": "A split photographic invitation in charcoal and ivory, with warm natural couple portraits.",
+    "file": "/template-thumbnails/cahaya-janji-v1.svg",
+    "sources": [
+      "/template-photos/ayu-dimas/couple.jpg"
+    ]
+  },
+  {
+    "slug": "mekar-cerita-gratis",
+    "name": "Mekar Cerita \u2014 Sample",
+    "category": "Botanical",
+    "theme": "Ivory storybook, peach florals and an arched wedding portrait.",
+    "file": "/template-thumbnails/mekar-cerita-gratis-v1.svg",
+    "sources": [
+      "/template-media/taman-cerita/couple-garden-v1.jpg",
+      "/template-media/taman-cerita/corner-foliage-v1.png",
+      "/template-media/taman-cerita/blossoms-clean-v1.png",
+      "/template-media/taman-cerita/bouquet-foliage-v1.png"
+    ]
+  }
+]

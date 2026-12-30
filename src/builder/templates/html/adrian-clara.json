@@ -1,0 +1,60 @@
+{
+  "bride": "Clara",
+  "groom": "Adrian",
+  "brideFull": "Clara Putri Anindya",
+  "groomFull": "Adrian Mahendra",
+  "brideParents": "Putri dari Bapak Budi Santoso\n& Ibu Ratna Puspita",
+  "groomParents": "Putra dari Bapak Andi Mahendra\n& Ibu Maya Lestari",
+  "coverImage": "/template-photos/adrian-clara/couple.jpg",
+  "heroBgImage": "/template-photos/adrian-clara/courtyard.jpg",
+  "quoteImage": "/template-photos/adrian-clara/courtyard.jpg",
+  "bridePhoto": "/template-photos/adrian-clara/bride.jpg",
+  "groomPhoto": "/template-photos/adrian-clara/groom.jpg",
+  "gallery": [
+    "/template-photos/adrian-clara/couple.jpg",
+    "/template-photos/adrian-clara/courtyard.jpg",
+    "/template-photos/adrian-clara/bride.jpg",
+    "/template-photos/adrian-clara/groom.jpg",
+    "/template-photos/adrian-clara/rings.jpg"
+  ],
+  "dateLong": "Minggu, 20 Juni 2027",
+  "targetDate": "2027-06-20T08:00:00+07:00",
+  "quote": "Dengan penuh rasa syukur dan kebahagiaan, kami mengundang Anda untuk berbagi doa dan merayakan awal perjalanan kami.",
+  "stories": [
+    {
+      "chapter": "2019",
+      "title": "Pertemuan pertama",
+      "text": "Sebuah pertemuan sederhana menjadi awal dari percakapan yang ingin terus kami lanjutkan."
+    },
+    {
+      "chapter": "2023",
+      "title": "Tumbuh bersama",
+      "text": "Kami belajar mengenal, saling mendengar, dan memilih untuk berjalan ke arah yang sama."
+    },
+    {
+      "chapter": "2027",
+      "title": "Memulai selamanya",
+      "text": "Dengan restu keluarga, kami bersiap mengikat janji dan membangun rumah dalam kebersamaan."
+    }
+  ],
+  "saveTheDateQuote": "Dengan segala kerendahan hati, kami menantikan kehadiran Anda untuk menjadi saksi hari bahagia kami.",
+  "galleryQuote": "Beberapa potongan kecil dari perjalanan yang begitu kami syukuri.",
+  "akad": {
+    "date": "Minggu, 20 Juni 2027",
+    "time": "08.00–10.00 WIB",
+    "venue": "Gedung Serbaguna Puspa",
+    "address": "Bandung, Jawa Barat",
+    "mapsUrl": ""
+  },
+  "resepsi": {
+    "date": "Minggu, 20 Juni 2027",
+    "time": "11.00–14.00 WIB",
+    "venue": "Gedung Serbaguna Puspa",
+    "address": "Bandung, Jawa Barat",
+    "mapsUrl": ""
+  },
+  "closingText": "Merupakan kebahagiaan bagi kami untuk berbagi momen istimewa ini bersama keluarga dan sahabat terkasih. Terima kasih atas doa dan restu yang diberikan.",
+  "musicSrc": "/template-audio/adrian-clara/teruntuk-mia.mp3",
+  "musicTitle": "Nuh... — Teruntuk Mia",
+  "brand": "Usai Menanti"
+}

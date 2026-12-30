@@ -1,0 +1,606 @@
+/* Botanical: sage foliage, ivory paper, quiet arch-shaped photography. */
+.pinvite-botanical {
+  --bt-ink: #23382b;
+  --bt-paper: #f6f1e7;
+  --bt-sage: #6b8f71;
+  --bt-mist: #e5e9dd;
+  -webkit-font-smoothing: antialiased;
+}
+.pinvite-botanical :where(button, a, input, textarea, select):focus-visible {
+  outline: 2px solid #8caa8d;
+  outline-offset: 5px;
+}
+.pinvite-botanical :where(button, a) {
+  -webkit-tap-highlight-color: transparent;
+}
+.pinvite-botanical button {
+  cursor: pointer;
+}
+.pinvite-botanical button:disabled {
+  cursor: default;
+}
+.pinvite-botanical .bt-scroll {
+  scroll-behavior: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #9eaf98 var(--bt-paper);
+}
+.pinvite-botanical .bt-section {
+  padding: clamp(4rem, 8cqi, 7rem) clamp(1.5rem, 6cqi, 5rem);
+  scroll-margin-top: 20px;
+}
+.pinvite-botanical .bt-section-inner {
+  max-width: 1100px;
+}
+.pinvite-botanical .bt-section :where(p.text-xs) {
+  font-size: 13px;
+  line-height: 1.95;
+}
+.pinvite-botanical .bt-section :where(p.text-sm) {
+  line-height: 1.9;
+}
+.pinvite-botanical .bt-section :where(p.uppercase) {
+  font-size: 10px;
+  line-height: 1.7;
+  letter-spacing: 0.23em;
+}
+.pinvite-botanical .bt-section :where(h2) {
+  text-wrap: balance;
+}
+.pinvite-botanical .bt-sprig {
+  color: var(--bt-sage);
+  pointer-events: none;
+}
+.pinvite-botanical .bt-cover {
+  isolation: isolate;
+}
+.pinvite-botanical .bt-cover::after {
+  content: "";
+  position: absolute;
+  inset: 18px;
+  border: 1px solid #6b8f7129;
+  pointer-events: none;
+  z-index: -1;
+  border-radius: 180px 180px 2px 2px;
+}
+.pinvite-botanical .bt-cover-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 28px;
+  min-height: 100%;
+  width: min(100%, 1200px);
+  margin-inline: auto;
+  padding: max(48px, env(safe-area-inset-top)) 32px max(48px, env(safe-area-inset-bottom));
+}
+.pinvite-botanical .bt-cover-photo {
+  position: relative;
+  width: min(62cqi, 280px);
+  aspect-ratio: 3 / 4;
+  padding: 9px;
+  border: 1px solid #6b8f7159;
+  border-radius: 999px 999px 4px 4px;
+}
+.pinvite-botanical .bt-cover-photo-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  overflow: hidden;
+  background: var(--bt-mist);
+  display: grid;
+  place-items: center;
+}
+.pinvite-botanical .bt-cover-photo :where(img, video) {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.pinvite-botanical .bt-photo-caption {
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 0 13px;
+  background: var(--bt-paper);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 18px;
+  font-style: italic;
+  color: #56725a;
+}
+.pinvite-botanical .bt-cover-copy {
+  text-align: center;
+  width: 100%;
+  max-width: 440px;
+}
+.pinvite-botanical .bt-cover-copy > p:first-child {
+  font-size: 10px;
+  letter-spacing: 0.28em;
+}
+.pinvite-botanical .bt-cover-names {
+  margin: 18px 0 20px;
+  font-weight: 400;
+  font-size: clamp(3.4rem, 12cqi, 5.5rem);
+  line-height: 0.95;
+  overflow-wrap: anywhere;
+}
+.pinvite-botanical .bt-cover-names span {
+  display: block;
+}
+.pinvite-botanical .bt-cover-names i {
+  display: block;
+  font-size: 0.5em;
+  line-height: 1.45;
+  color: var(--bt-sage);
+}
+.pinvite-botanical .bt-cover-date {
+  margin: 17px 0 26px;
+  text-transform: uppercase;
+  letter-spacing: 0.19em;
+  font-size: 11px;
+}
+.pinvite-botanical .bt-cover-recipient {
+  border-top: 1px solid #6b8f712b;
+  padding-top: 23px;
+}
+.pinvite-botanical .bt-cover-message {
+  max-width: 320px;
+  margin: 17px auto 22px;
+  color: #536353;
+  font-size: 13px;
+  line-height: 1.9;
+}
+.pinvite-botanical .bt-open-button {
+  min-height: 52px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  border: 1px solid var(--bt-ink);
+  border-radius: 99px;
+  background: var(--bt-ink);
+  color: var(--bt-paper);
+  padding: 15px 25px;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  transition:
+    background 0.3s,
+    box-shadow 0.3s,
+    transform 0.3s;
+}
+.pinvite-botanical .bt-open-button:hover {
+  background: #3a5641;
+  box-shadow: 0 8px 24px #23382b18;
+  transform: translateY(-2px);
+}
+.pinvite-botanical .bt-open-button svg:last-child {
+  transition: transform 0.3s;
+}
+.pinvite-botanical .bt-open-button:hover svg:last-child {
+  transform: translate(2px, -2px);
+}
+.pinvite-botanical .bt-cover-sprig {
+  position: absolute;
+  width: clamp(110px, 20cqi, 210px);
+  opacity: 0.64;
+  z-index: -1;
+}
+.pinvite-botanical .bt-cover-sprig-left {
+  left: 22px;
+  top: 36px;
+  transform: none;
+}
+.pinvite-botanical .bt-cover-sprig-right {
+  right: 22px;
+  bottom: 18px;
+  width: clamp(76px, 11cqi, 128px);
+  transform: scaleX(-1);
+}
+.pinvite-botanical .bt-opening {
+  min-height: min(940px, 100dvh);
+  padding-top: 65px;
+  padding-bottom: 65px;
+}
+.pinvite-botanical .bt-opening-photo {
+  object-position: 62% center;
+  animation: bt-drift 22s ease-in-out infinite alternate;
+}
+.pinvite-botanical .bt-opening-shade {
+  background:
+    linear-gradient(90deg, #172a20ed 0%, #1c3025b8 42%, #23382b30 100%),
+    linear-gradient(0deg, #23382b 0%, transparent 50%);
+}
+.pinvite-botanical .bt-hero-names {
+  max-width: 800px;
+  font-size: clamp(3.8rem, 12cqi, 8rem);
+  letter-spacing: -0.035em;
+}
+.pinvite-botanical .bt-next-section {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 48px;
+  margin-top: 30px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  border-bottom: 1px solid #f6f1e74d;
+  color: #f6f1e7d9;
+}
+.pinvite-botanical .bt-next-section svg {
+  transition: transform 0.3s;
+}
+.pinvite-botanical .bt-next-section:hover svg {
+  transform: translateY(4px);
+}
+.pinvite-botanical .bt-quote {
+  overflow: hidden;
+}
+.pinvite-botanical .bt-quote-sprig {
+  position: absolute;
+  right: 24px;
+  bottom: 16px;
+  width: 140px;
+  opacity: 0.23;
+  transform: rotate(-20deg);
+  z-index: -1;
+}
+.pinvite-botanical .bt-couple {
+  background: #2d4434;
+}
+.pinvite-botanical .bt-couple-grid {
+  gap: clamp(2.75rem, 7cqi, 6rem);
+  max-width: 940px;
+  margin-inline: auto;
+}
+.pinvite-botanical .bt-couple-photo {
+  border-radius: 240px 240px 4px 4px;
+  padding: 8px;
+  border: 1px solid #e5e9dd40;
+  background: transparent;
+}
+.pinvite-botanical .bt-couple-photo img {
+  border-radius: inherit;
+  object-position: center 30%;
+}
+.pinvite-botanical .bt-story {
+  background: #e9ecdf;
+}
+.pinvite-botanical .bt-story article {
+  padding-block: 28px;
+}
+.pinvite-botanical .bt-events {
+  background: #203729;
+}
+.pinvite-botanical .bt-event-card {
+  display: flex;
+  flex-direction: column;
+  border-color: #c9d6c04d;
+  border-radius: 60px 4px 4px 4px;
+  background: #f6f1e707;
+  padding: 32px 25px;
+}
+.pinvite-botanical .bt-event-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #c9d6c0;
+}
+.pinvite-botanical .bt-event-card h3 {
+  font-size: 34px;
+}
+.pinvite-botanical .bt-event-map {
+  align-self: flex-start;
+  margin-top: auto;
+  border-radius: 30px;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  min-height: 46px;
+}
+.pinvite-botanical .bt-event-card > p:last-of-type {
+  margin-bottom: 28px;
+}
+.pinvite-botanical .bt-gallery {
+  background: #2d4434;
+}
+.pinvite-botanical .bt-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.pinvite-botanical .bt-gallery-item {
+  min-width: 0;
+}
+.pinvite-botanical .bt-gallery-frame {
+  height: 100%;
+  aspect-ratio: 3 / 4;
+  border-radius: 120px 120px 4px 4px;
+}
+.pinvite-botanical .bt-gallery-item-1 .bt-gallery-frame,
+.pinvite-botanical .bt-gallery-item-4 .bt-gallery-frame {
+  border-radius: 4px;
+}
+.pinvite-botanical .bt-gallery-item-1 .bt-gallery-frame,
+.pinvite-botanical .bt-gallery-item-3 .bt-gallery-frame,
+.pinvite-botanical .bt-gallery-item-5 .bt-gallery-frame {
+  transform: translateY(22px);
+}
+.pinvite-botanical .bt-gallery-grid {
+  padding-bottom: 22px;
+}
+.pinvite-botanical .bt-frame-number {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 100%;
+  background: #23382b99;
+  color: var(--bt-paper);
+  font-size: 10px;
+}
+.pinvite-botanical .bt-frame-open {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 100%;
+  background: var(--bt-paper);
+  color: var(--bt-ink);
+}
+.pinvite-botanical .bt-rsvp {
+  background: #e9ecdf;
+}
+.pinvite-botanical .bt-rsvp form {
+  border-color: #6b8f714d;
+  background: #f6f1e78c;
+  border-radius: 30px 4px 4px 4px;
+  padding: clamp(24px, 4cqi, 40px);
+}
+.pinvite-botanical .bt-rsvp :where(input, select, textarea) {
+  min-height: 48px;
+}
+.pinvite-botanical .bt-rsvp :where(label) {
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  line-height: 1.8;
+}
+.pinvite-botanical .bt-rsvp button[type="submit"] {
+  border-radius: 99px;
+  letter-spacing: 0.12em;
+}
+.pinvite-botanical .bt-gift article {
+  background: #fffdf54d;
+  border-radius: 4px;
+}
+.pinvite-botanical .bt-footer {
+  padding-bottom: 145px;
+}
+.pinvite-botanical .bt-navigation-wrap {
+  z-index: 45;
+  padding: 10px 12px max(12px, env(safe-area-inset-bottom));
+  pointer-events: none;
+}
+.pinvite-botanical .bt-navigation-fixed {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+.pinvite-botanical .bt-navigation-embedded {
+  position: relative;
+  flex-shrink: 0;
+  background: var(--bt-paper);
+  border-top: 1px solid #6b8f7126;
+  padding-top: 8px;
+  padding-bottom: max(8px, env(safe-area-inset-bottom));
+}
+.pinvite-botanical .bt-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 2px;
+  max-width: 570px;
+  margin-inline: auto;
+  padding: 6px;
+  border: 1px solid #6b8f7140;
+  border-radius: 28px;
+  background: #f6f1e7f5;
+  box-shadow: 0 8px 35px #11271d21;
+  pointer-events: auto;
+  backdrop-filter: blur(16px);
+}
+.pinvite-botanical .bt-navigation button {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  gap: 5px;
+  padding: 7px 3px;
+  border-radius: 22px;
+  color: #536b55;
+  font-size: 10px;
+  line-height: 1.2;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.pinvite-botanical .bt-navigation button:hover {
+  background: #dfe6d5;
+}
+.pinvite-botanical .bt-navigation button[aria-current] {
+  background: var(--bt-ink);
+  color: var(--bt-paper);
+}
+@container botanical (min-width: 760px) {
+  .pinvite-botanical .bt-cover-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(35px, 7cqi, 100px);
+    padding: 60px;
+  }
+  .pinvite-botanical .bt-cover::after {
+    border-radius: 4px;
+    inset: 28px;
+  }
+  .pinvite-botanical .bt-cover-photo {
+    width: 100%;
+    max-width: 440px;
+  }
+  .pinvite-botanical .bt-cover-names {
+    font-size: clamp(4.8rem, 8cqi, 7rem);
+  }
+  .pinvite-botanical .bt-cover-message {
+    font-size: 14px;
+  }
+  .pinvite-botanical .bt-couple-grid > :last-child {
+    padding-top: 70px;
+  }
+  .pinvite-botanical .bt-gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+  .pinvite-botanical .bt-gallery-item .bt-gallery-frame {
+    transform: none;
+  }
+  .pinvite-botanical .bt-gallery-item-1 .bt-gallery-frame,
+  .pinvite-botanical .bt-gallery-item-4 .bt-gallery-frame {
+    transform: translateY(50px);
+  }
+  .pinvite-botanical .bt-gallery-grid {
+    padding-bottom: 50px;
+  }
+  .pinvite-botanical .bt-event-card {
+    padding: 40px 35px;
+  }
+}
+@container botanical (max-width: 759px) {
+  .pinvite-botanical .bt-split,
+  .pinvite-botanical .bt-events-grid,
+  .pinvite-botanical .bt-couple-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pinvite-botanical .bt-couple-grid {
+    max-width: 430px;
+  }
+  .pinvite-botanical .bt-opening {
+    min-height: 720px;
+  }
+  .pinvite-botanical .bt-opening-shade {
+    background:
+      linear-gradient(90deg, #172a20d9, #1c30258c), linear-gradient(0deg, #23382b, #23382b00);
+  }
+  .pinvite-botanical .bt-opening .mt-12.grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    margin-top: 34px;
+  }
+  .pinvite-botanical .bt-opening .md\:text-right {
+    text-align: left;
+  }
+  .pinvite-botanical .bt-story article {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pinvite-botanical .bt-gallery > .bt-section-inner > .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@keyframes bt-drift {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.055) translateY(-0.5%);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pinvite-botanical .bt-photo-drift {
+    animation: bt-drift 20s ease-in-out infinite alternate;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pinvite-botanical .bt-scroll {
+    scroll-behavior: auto;
+  }
+  .pinvite-botanical *,
+  .pinvite-botanical *::before,
+  .pinvite-botanical *::after {
+    animation: none !important;
+    transition-duration: 0s !important;
+  }
+}
+
+/* Keep editorial copy aligned to its grid rather than the canvas' inherited center. */
+.pinvite-botanical .bt-section {
+  text-align: left;
+}
+.pinvite-botanical .bt-event-card {
+  text-align: left;
+}
+.pinvite-botanical .bt-cover-sprig-right {
+  opacity: 0.3;
+}
+@container botanical (max-width: 759px) {
+  .pinvite-botanical .bt-cover-photo {
+    width: min(56cqi, 230px);
+  }
+  .pinvite-botanical .bt-cover-names {
+    font-size: clamp(2.7rem, 11.5cqi, 4.8rem);
+    line-height: 1.1;
+  }
+  .pinvite-botanical .bt-cover-names span {
+    display: inline;
+  }
+  .pinvite-botanical .bt-cover-names i {
+    display: inline;
+    margin-inline: 0.16em;
+    font-size: 0.65em;
+  }
+  .pinvite-botanical .bt-cover-layout {
+    gap: 25px;
+  }
+}
+
+.pinvite-botanical .bt-rsvp button[type="submit"]:hover {
+  background: #3a5641;
+}
+
+/* Query inner surfaces so the public fixed cover/navigation remain viewport-bound. */
+.pinvite-botanical .bt-scroll,
+.pinvite-botanical .bt-page,
+.pinvite-botanical .bt-cover {
+  container: botanical / inline-size;
+}
+
+/* A portrait composition keeps both faces in frame on narrow invitation surfaces. */
+.pinvite-botanical .bt-opening-portrait {
+  display: none;
+}
+@container botanical (max-width: 759px) {
+  .pinvite-botanical .bt-opening-wide {
+    display: none;
+  }
+  .pinvite-botanical .bt-opening-portrait {
+    display: block;
+    object-position: center 25%;
+  }
+}
+
+@container botanical (max-width: 759px) {
+  .pinvite-botanical .bt-cover-sprig-left {
+    left: 14px;
+    top: 28px;
+    width: 100px;
+  }
+  .pinvite-botanical .bt-cover-sprig-right {
+    right: 12px;
+    bottom: 12px;
+    width: 64px;
+  }
+}

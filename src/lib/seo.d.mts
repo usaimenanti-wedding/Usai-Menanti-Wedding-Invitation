@@ -1,0 +1,13 @@
+export const SITE_URL: string;
+export const INDEXABLE: boolean;
+export const BRAND: string;
+export const HOME_TITLE: string;
+export const HOME_DESCRIPTION: string;
+export function validSiteOrigin(value: string): string;
+export function absoluteUrl(path?: string): string;
+export function publicHead(options: {title: string; description: string; path?: string; noindex?: boolean}): {meta: any[]; links: {rel: string; href: string}[]};
+export function homepageSchema(): Record<string, unknown> | null;
+export function serializeSchema(value: unknown): string;
+export function isPublicMarketingPath(path: string): boolean;
+export function robotsText(origin?: string, enabled?: boolean): string;
+export function sitemapXml(origin?: string, enabled?: boolean): string;

@@ -1,0 +1,770 @@
+.sp-scene {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  container-type: size;
+  perspective: 1300px;
+  isolation: isolate;
+  background: #f8eedc;
+}
+.sp-scene img {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+}
+.sp-scene-backdrop {
+  position: absolute;
+  inset: -3%;
+  width: 106% !important;
+  max-width: none;
+  height: 106% !important;
+  object-fit: cover;
+  animation: sp-background-breathe 26s ease-in-out infinite alternate;
+  z-index: 0;
+}
+.sp-scene-haze {
+  position: absolute;
+  inset: 30% -35% 12%;
+  background: radial-gradient(ellipse, #fff8e57a, transparent 67%);
+  animation: sp-haze-drift 22s ease-in-out infinite alternate;
+  z-index: 1;
+}
+.sp-scene-building {
+  position: absolute;
+  bottom: 12%;
+  left: 50%;
+  width: min(114cqw, 77cqh);
+  transform: translateX(-50%);
+  z-index: 2;
+  animation: sp-building-arrive 1.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.sp-scene-building img {
+  filter: drop-shadow(0 8px 6px #7257300d);
+}
+.sp-scene-plant {
+  position: absolute;
+  z-index: 4;
+  transform-origin: 50% 100%;
+}
+.sp-scene-plant img {
+  animation: sp-leaf-wind 10s ease-in-out infinite alternate;
+  transform-origin: 50% 96%;
+}
+.sp-scene-branch-left {
+  left: -6%;
+  bottom: 12%;
+  width: min(43cqw, 38cqh);
+  transform: rotate(-9deg);
+}
+.sp-scene-branch-left img {
+  animation-name: sp-branch-wind;
+  animation-duration: 13s;
+}
+.sp-scene-branch-right {
+  right: -8%;
+  bottom: 28%;
+  width: min(32cqw, 27cqh);
+  transform: scaleX(-1) rotate(-13deg);
+  opacity: 0.85;
+  z-index: 1;
+}
+.sp-scene-branch-right img {
+  animation-name: sp-branch-wind;
+  animation-duration: 17s;
+  animation-delay: -5s;
+}
+.sp-scene-leaf-one {
+  right: -10%;
+  bottom: 8%;
+  width: min(43cqw, 36cqh);
+  transform: rotate(-10deg);
+}
+.sp-scene-leaf-one img {
+  animation-duration: 11s;
+  animation-delay: -2s;
+}
+.sp-scene-leaf-two {
+  right: -5%;
+  bottom: 1%;
+  width: min(34cqw, 30cqh);
+  transform: rotate(24deg);
+  z-index: 6;
+}
+.sp-scene-leaf-two img {
+  animation-duration: 14s;
+  animation-delay: -7s;
+}
+.sp-scene-leaf-three {
+  left: -11%;
+  bottom: -3%;
+  width: min(40cqw, 33cqh);
+  transform: scaleX(-1) rotate(20deg);
+  z-index: 6;
+}
+.sp-scene-leaf-three img {
+  animation-duration: 12s;
+  animation-delay: -4s;
+}
+.sp-scene-water {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 16%;
+  background: linear-gradient(180deg, transparent, #a9a27325);
+  z-index: 3;
+}
+.sp-scene-water span {
+  position: absolute;
+  left: 50%;
+  bottom: 25%;
+  width: 130px;
+  height: 13px;
+  border: 1px solid #b29b6e50;
+  border-radius: 50%;
+  animation: sp-water-ring 8s ease-out infinite;
+}
+.sp-scene-water span:nth-child(2) {
+  left: 23%;
+  bottom: 17%;
+  animation-delay: -3s;
+}
+.sp-scene-water span:nth-child(3) {
+  left: 70%;
+  bottom: 50%;
+  animation-delay: -5s;
+}
+.sp-scene-lotus {
+  position: absolute;
+  bottom: 0;
+  width: min(24cqw, 19cqh);
+  z-index: 7;
+  animation: sp-lotus-float 8s ease-in-out infinite alternate;
+}
+.sp-scene-lotus img {
+  transform-origin: 50% 80%;
+  animation: sp-bloom-breathe 11s ease-in-out infinite alternate;
+}
+.sp-scene-lotus-0 {
+  left: 2%;
+  bottom: 1%;
+  width: min(18cqw, 16cqh);
+}
+.sp-scene-lotus-1 {
+  left: 22%;
+  width: min(17cqw, 13cqh);
+  bottom: 2%;
+  animation-delay: -4s;
+}
+.sp-scene-lotus-1 img {
+  animation-duration: 14s;
+  animation-delay: -6s;
+}
+.sp-scene-lotus-2 {
+  right: 8%;
+  bottom: 6%;
+  width: min(13cqw, 11cqh);
+  animation-duration: 10s;
+  animation-delay: -6s;
+}
+.sp-scene-lotus-2 img {
+  animation-duration: 12s;
+  animation-delay: -3s;
+}
+.sp-scene-gates {
+  position: absolute;
+  bottom: 9%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(62cqw, 43cqh);
+  height: 38%;
+  max-height: 44cqw;
+  z-index: 3;
+  perspective: 1100px;
+  transform-style: preserve-3d;
+}
+.sp-scene-door {
+  position: absolute;
+  top: 0;
+  width: 51%;
+  height: 100%;
+  transform-style: preserve-3d;
+  backface-visibility: visible;
+}
+.sp-scene-door img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  filter: drop-shadow(3px 4px 4px #4c351b20);
+}
+.sp-scene-door-left {
+  left: 0;
+  transform-origin: 4% 50%;
+}
+.sp-scene-door-right {
+  right: 0;
+  transform-origin: 96% 50%;
+}
+.sp-scene-door-right img {
+  transform: scaleX(-1);
+}
+.sp-scene-petals {
+  position: absolute;
+  inset: 24% 0 0;
+  z-index: 5;
+}
+.sp-scene-petals span {
+  position: absolute;
+  top: 5%;
+  left: 20%;
+  width: 5px;
+  height: 8px;
+  border-radius: 80% 10% 70% 30%;
+  background: #f1d1a7a8;
+  animation: sp-petal-drift 19s linear infinite;
+  opacity: 0;
+}
+.sp-scene-petals span:nth-child(2) {
+  left: 75%;
+  animation-delay: -7s;
+  animation-duration: 24s;
+}
+.sp-scene-petals span:nth-child(3) {
+  left: 48%;
+  animation-delay: -13s;
+  animation-duration: 22s;
+}
+.sp-scene-petals span:nth-child(4) {
+  left: 8%;
+  animation-delay: -4s;
+  animation-duration: 27s;
+}
+.sp-scene-petals span:nth-child(5) {
+  left: 88%;
+  animation-delay: -17s;
+  animation-duration: 25s;
+}
+.sp-scene[data-running="false"] * {
+  animation-play-state: paused !important;
+}
+.sp-scene-custom-photo {
+  height: 100% !important;
+  object-fit: cover;
+  animation: sp-photo-breathe 22s ease-in-out infinite alternate;
+}
+.sp-botanical-accent {
+  position: absolute;
+  left: -55px;
+  bottom: -15px;
+  width: 220px;
+  height: 320px;
+  pointer-events: none;
+  opacity: 0.5;
+  z-index: 0;
+}
+.sp-botanical-accent img {
+  position: absolute;
+  display: block;
+  max-width: 100%;
+  transform-origin: 50% 96%;
+}
+.sp-accent-leaf-one {
+  width: 140px;
+  bottom: 0;
+  left: 0;
+  animation: sp-accent-leaf-a 13s ease-in-out infinite alternate;
+}
+.sp-accent-leaf-two {
+  width: 120px;
+  bottom: -25px;
+  left: 65px;
+  animation: sp-accent-leaf-b 11s ease-in-out infinite alternate;
+}
+.sp-accent-branch {
+  width: 180px;
+  left: -20px;
+  bottom: 10px;
+  animation: sp-branch-wind 17s ease-in-out infinite alternate;
+}
+.sp-accent-bloom {
+  width: 95px;
+  left: 76px;
+  bottom: 3px;
+  animation: sp-bloom-breathe 10s ease-in-out infinite alternate;
+}
+.sp-invitation .sp-gunungan path {
+  stroke-dasharray: 1;
+  animation: sp-ornament-draw 2.8s ease both;
+}
+.sp-invitation .sp-gunungan {
+  animation: sp-ornament-glow 8s ease-in-out infinite alternate;
+}
+.sp-portrait {
+  overflow: hidden;
+}
+.sp-portrait .sp-portrait-photo {
+  animation: sp-photo-breathe 22s ease-in-out infinite alternate;
+}
+.sp-portraits article:nth-child(2) .sp-portrait-photo {
+  animation-delay: -9s;
+  animation-duration: 26s;
+}
+@keyframes sp-background-breathe {
+  from {
+    transform: scale(1) translateX(0);
+  }
+  to {
+    transform: scale(1.025) translateX(-0.5%);
+  }
+}
+@keyframes sp-haze-drift {
+  from {
+    transform: translateX(-5%);
+    opacity: 0.4;
+  }
+  to {
+    transform: translateX(5%);
+    opacity: 0.9;
+  }
+}
+@keyframes sp-building-arrive {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(22px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0) scale(1);
+  }
+}
+@keyframes sp-leaf-wind {
+  from {
+    transform: rotate(-3deg) skewX(-0.5deg);
+  }
+  to {
+    transform: rotate(3deg) skewX(0.5deg);
+  }
+}
+@keyframes sp-branch-wind {
+  from {
+    transform: rotate(-1.5deg);
+  }
+  to {
+    transform: rotate(2deg);
+  }
+}
+@keyframes sp-lotus-float {
+  from {
+    transform: translateY(0) rotate(-1deg);
+  }
+  to {
+    transform: translateY(-5px) rotate(1.5deg);
+  }
+}
+@keyframes sp-bloom-breathe {
+  from {
+    transform: scale(0.96) rotate(-1deg);
+  }
+  to {
+    transform: scale(1.025) rotate(1deg);
+  }
+}
+@keyframes sp-water-ring {
+  0% {
+    transform: translateX(-50%) scale(0.3);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateX(-50%) scale(1.6);
+    opacity: 0;
+  }
+}
+@keyframes sp-petal-drift {
+  0% {
+    transform: translate(0, -20px) rotate(0);
+    opacity: 0;
+  }
+  12%,
+  72% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate(50px, 420px) rotate(220deg);
+    opacity: 0;
+  }
+}
+@keyframes sp-photo-breathe {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.025);
+  }
+}
+@keyframes sp-ornament-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes sp-ornament-glow {
+  from {
+    opacity: 0.65;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes sp-accent-leaf-a {
+  from {
+    transform: rotate(-18deg);
+  }
+  to {
+    transform: rotate(-12deg);
+  }
+}
+@keyframes sp-accent-leaf-b {
+  from {
+    transform: rotate(24deg);
+  }
+  to {
+    transform: rotate(30deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-scene *,
+  .sp-botanical-accent * {
+    animation: none !important;
+  }
+  .sp-scene-building {
+    opacity: 1;
+  }
+}
+/* Keep architecture below the cover typography at wide and short viewports. */
+.sp-cover .sp-scene-building {
+  width: min(114cqw, 60cqh);
+  bottom: 10%;
+}
+.sp-cover .sp-scene-gates {
+  width: min(50cqw, 26cqh);
+  height: 26%;
+  bottom: 9%;
+  max-height: 58cqw;
+}
+.sp-scene-door img {
+  width: 156%;
+  max-width: none;
+  transform: translateX(-18%);
+}
+.sp-scene-door-right img {
+  transform: translateX(-18%) scaleX(-1);
+}
+/* Camera rig, staged architecture and a separate floral foreground. */
+.sp-scene-camera {
+  position: absolute;
+  inset: 0;
+  transform-origin: 50% 78%;
+  will-change: transform;
+}
+.sp-scene-gates {
+  animation: sp-gates-arrive 1.5s 0.72s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.sp-scene-plant {
+  animation: sp-plant-arrive 1.9s 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.sp-scene-building {
+  animation-duration: 2.2s;
+}
+.sp-scene-branch-right {
+  animation-delay: 0.55s;
+}
+.sp-scene-leaf-two {
+  animation-delay: 0.7s;
+}
+.sp-scene-leaf-three {
+  animation-delay: 0.9s;
+}
+.sp-floral-frame {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+  pointer-events: none;
+}
+.sp-flower-bank {
+  position: absolute;
+  bottom: -2%;
+  width: min(42cqw, 43cqh);
+  height: min(56cqw, 58cqh);
+  animation: sp-floral-arrive 2.2s 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.sp-flower-bank-left {
+  left: -6%;
+}
+.sp-flower-bank-right {
+  right: -6%;
+  animation-delay: 0.7s;
+}
+.sp-floral-spray {
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  transform-origin: 30% 95%;
+  animation: sp-flower-spray-wind 12s ease-in-out infinite alternate;
+}
+.sp-flower-bank-right .sp-floral-spray {
+  animation-name: sp-flower-spray-wind-right;
+  animation-duration: 15s;
+  animation-delay: -6s;
+}
+.sp-single-bloom {
+  position: absolute;
+  display: block;
+  width: 30%;
+  animation: sp-blossom-rise 2s 0.9s ease both;
+}
+.sp-single-bloom img {
+  animation: sp-individual-bloom 8s ease-in-out infinite alternate;
+  transform-origin: 50% 55%;
+}
+.sp-single-bloom-0 {
+  top: 12%;
+  left: 28%;
+}
+.sp-single-bloom-1 {
+  top: 39%;
+  left: 50%;
+  width: 34%;
+  animation-delay: 1.1s;
+}
+.sp-single-bloom-1 img {
+  animation-duration: 11s;
+  animation-delay: -3s;
+}
+.sp-single-bloom-2 {
+  top: 66%;
+  left: 21%;
+  width: 29%;
+  animation-delay: 1.3s;
+}
+.sp-single-bloom-2 img {
+  animation-duration: 13s;
+  animation-delay: -6s;
+}
+.sp-single-bloom-3 {
+  top: 78%;
+  left: 61%;
+  width: 25%;
+  animation-delay: 1.5s;
+}
+.sp-single-bloom-3 img {
+  animation-duration: 10s;
+  animation-delay: -4s;
+}
+.sp-flower-bank-right .sp-single-bloom-0 {
+  left: 55%;
+  top: 7%;
+}
+.sp-flower-bank-right .sp-single-bloom-1 {
+  left: 13%;
+  top: 43%;
+}
+.sp-flower-bank-right .sp-single-bloom-2 {
+  left: 52%;
+  top: 61%;
+}
+.sp-flower-bank-right .sp-single-bloom-3 {
+  left: 9%;
+  top: 80%;
+}
+.sp-jasmine-strand {
+  position: absolute;
+  top: -3%;
+  width: min(5cqw, 5cqh);
+  height: min(32cqw, 30cqh);
+  transform-origin: 50% 0;
+  animation: sp-jasmine-pendulum 10s ease-in-out infinite alternate;
+}
+.sp-jasmine-strand img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+.sp-jasmine-strand-0 {
+  left: 3%;
+  animation-delay: -2s;
+}
+.sp-jasmine-strand-1 {
+  left: 9%;
+  height: min(24cqw, 23cqh);
+  animation-duration: 13s;
+  animation-delay: -7s;
+}
+.sp-jasmine-strand-2 {
+  right: 3%;
+  animation-duration: 12s;
+  animation-delay: -5s;
+}
+.sp-jasmine-strand-3 {
+  right: 9%;
+  height: min(24cqw, 23cqh);
+  animation-duration: 15s;
+  animation-delay: -9s;
+}
+.sp-accent-floral-spray {
+  width: 210px;
+  bottom: -15px;
+  left: -25px;
+  animation: sp-flower-spray-wind 15s ease-in-out infinite alternate;
+}
+.sp-accent-single-flower {
+  width: 76px;
+  left: 93px;
+  bottom: 28px;
+  animation: sp-individual-bloom 10s ease-in-out infinite alternate;
+}
+@keyframes sp-gates-arrive {
+  from {
+    opacity: 0;
+    translate: 0 32px;
+    scale: 0.95;
+    filter: blur(2px);
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+    scale: 1;
+    filter: blur(0);
+  }
+}
+@keyframes sp-plant-arrive {
+  from {
+    opacity: 0;
+    translate: 0 30px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes sp-floral-arrive {
+  from {
+    opacity: 0;
+    translate: 0 45px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@keyframes sp-blossom-rise {
+  from {
+    opacity: 0;
+    scale: 0.65;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes sp-individual-bloom {
+  from {
+    transform: scale(0.95) rotate(-3deg);
+  }
+  to {
+    transform: scale(1.04) rotate(3deg);
+  }
+}
+@keyframes sp-flower-spray-wind {
+  from {
+    transform: rotate(-2deg);
+  }
+  to {
+    transform: rotate(2deg);
+  }
+}
+@keyframes sp-flower-spray-wind-right {
+  from {
+    transform: scaleX(-1) rotate(-2deg);
+  }
+  to {
+    transform: scaleX(-1) rotate(2deg);
+  }
+}
+@keyframes sp-jasmine-pendulum {
+  from {
+    transform: rotate(-3deg);
+  }
+  to {
+    transform: rotate(3deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-scene-camera {
+    transform: none !important;
+    will-change: auto;
+  }
+  .sp-scene-gates {
+    opacity: 1;
+    filter: none;
+  }
+  .sp-single-bloom {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+.sp-jasmine-strand img {
+  width: 300%;
+  max-width: none;
+  height: 100%;
+  object-fit: contain;
+  transform: translateX(-33.333%);
+}
+
+.sp-floral-corner {
+  position: absolute;
+  top: -13%;
+  width: min(33cqw, 30cqh);
+  height: min(48cqw, 44cqh);
+  animation: sp-floral-arrive 2.1s 0.45s ease both;
+}
+.sp-floral-corner-left {
+  left: -5%;
+}
+.sp-floral-corner-right {
+  right: -5%;
+  animation-delay: 0.65s;
+}
+.sp-corner-spray {
+  height: 100% !important;
+  object-fit: contain;
+  rotate: 180deg;
+  transform-origin: 50% 20%;
+  animation: sp-branch-wind 16s ease-in-out infinite alternate;
+}
+.sp-floral-corner-right .sp-corner-spray {
+  scale: -1 1;
+  animation-duration: 19s;
+  animation-delay: -6s;
+}
+.sp-corner-bloom {
+  position: absolute;
+  top: 52%;
+  left: 28%;
+  width: 33% !important;
+  animation: sp-individual-bloom 12s ease-in-out infinite alternate;
+}
+@media (max-width: 480px) {
+  .sp-floral-corner {
+    top: -11%;
+    width: 33cqw;
+    height: 48cqw;
+  }
+}

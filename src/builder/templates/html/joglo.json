@@ -1,0 +1,168 @@
+{
+  "guestName": "Tamu Undangan",
+  "coverImage": "/template-media/joglo/couple-v1.jpg",
+  "sideImage": "/template-media/joglo/couple-v1.jpg",
+  "heroImages": [
+    "/template-media/joglo/walk-v1.jpg",
+    "/template-media/joglo/couple-v1.jpg"
+  ],
+  "groom": "Pramudya",
+  "bride": "Nawang",
+  "groomFull": "Pramudya Adinata",
+  "brideFull": "Nawang Sekar Arum",
+  "groomParents": "Putra pertama dari\nBapak Satrio Adinata\n& Ibu Rukmini Handayani",
+  "brideParents": "Putri kedua dari\nBapak Wiratama Santoso\n& Ibu Dyah Purnamasari",
+  "groomIg": "",
+  "brideIg": "",
+  "groomPhoto": "/template-media/joglo/groom-v1.jpg",
+  "bridePhoto": "/template-media/joglo/bride-v1.jpg",
+  "dateLong": "28 Februari 2027",
+  "targetDate": "2027-02-28T08:00:00+07:00",
+  "ayat": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri supaya kamu mendapat ketenangan hati dan dijadikan-Nya kasih sayang di antara kamu. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berfikir.",
+  "ayatRef": "QS. Ar-Rum : 21",
+  "quote": "“My heart is stronger now that you're in it.” - The Secret World Of Arrietty",
+  "quoteImage": "/template-media/joglo/walk-v1.jpg",
+  "stories": [
+    {
+      "chapter": "Chapter 1",
+      "title": "The First Spark",
+      "text": "Semuanya dimulai dari sebuah ketidaksengajaan. Sebuah sapaan singkat atau tatapan mata yang tak sengaja bertemu. Di babak ini, bintang-bintang mulai bergeser, menyusun skenario pertemuan yang nantinya akan mengubah hidup kita selamanya."
+    },
+    {
+      "chapter": "Chapter 2",
+      "title": "The Journey",
+      "text": "Bukan tentang seberapa cepat kita sampai, tapi tentang siapa yang bertahan di samping kita saat badai datang. Di chapter ini, kita belajar tentang kompromi, tawa yang dibagi, dan air mata yang menguatkan."
+    },
+    {
+      "chapter": "Chapter 3",
+      "title": "The Proposal",
+      "text": "Hingga akhirnya, rasa ragu berganti menjadi keyakinan mutlak. Di titik ini, kita memutuskan untuk berhenti mencari dan mulai membangun — sebuah janji suci yang kini telah nyata."
+    }
+  ],
+  "saveTheDateQuote": "“Pernikahan adalah ibadah, dan setiap ibadah bermuara pada cinta-Nya sebagai tujuan. Sudah sewajarnya setiap upaya meraih cinta-Nya dilakukan dengan sukacita.”",
+  "calendarUrl": "https://www.google.com/calendar/render?action=TEMPLATE&text=The+Wedding+of+Nawang+%26+Pramudya&dates=20270228T080000/20270228T130000",
+  "akad": {
+    "date": "Minggu, 28 Februari 2027",
+    "time": "08.00 - 10.00 WIB",
+    "venue": "Harris Convention Hall",
+    "address": "Jl. Bulevar Bar. No.JA, Marga Mulya, Kec. Bekasi Utara, Kota Bekasi, Jawa Barat 17142",
+    "mapsUrl": "https://maps.app.goo.gl/RFGghA9JKs57ejos6"
+  },
+  "resepsi": {
+    "date": "Minggu, 28 Februari 2027",
+    "time": "11.00 - 13.00 WIB",
+    "venue": "Harris Convention Hall",
+    "address": "Jl. Bulevar Bar. No.JA, Marga Mulya, Kec. Bekasi Utara, Kota Bekasi, Jawa Barat 17142",
+    "mapsUrl": "https://maps.app.goo.gl/RFGghA9JKs57ejos6"
+  },
+  "dresscodeColors": [
+    "#8a3a2e",
+    "#c98074",
+    "#e9b3a8",
+    "#f3d3cc",
+    "#fbefeb"
+  ],
+  "photoboothUrl": "",
+  "liveStream": {
+    "date": "Minggu, 28 Februari 2027",
+    "time": "08.00 - 13.00 WIB",
+    "url": ""
+  },
+  "wishes": [
+    {
+      "name": "Nanda",
+      "time": "contoh",
+      "text": "Selamat atas langkah barunya. Semoga kalian selalu menjadi versi terbaik dari diri sendiri saat bersama-sama."
+    },
+    {
+      "name": "Keke",
+      "time": "contoh",
+      "text": "Selamat menempuh hidup baru. Semoga cinta kalian menjadi penyejuk hati bagi satu sama lain di kala lelah."
+    },
+    {
+      "name": "Fina & Agam",
+      "time": "contoh",
+      "text": "congratssss bestiee, semoga happy terus!"
+    },
+    {
+      "name": "Ghani & Vita",
+      "time": "contoh",
+      "text": "Selamattt semoga banyak kebahagiaan buat Nawang dan Pramudya!!"
+    }
+  ],
+  "rsvpEndpoint": "",
+  "gallery": [
+    "/template-media/joglo/couple-v1.jpg",
+    "/template-media/joglo/walk-v1.jpg",
+    "/template-media/joglo/bride-v1.jpg",
+    "/template-media/joglo/groom-v1.jpg"
+  ],
+  "galleryVideoUrl": "",
+  "galleryQuote": "“I was created in time to fill your time, and I use all the time in my life to love you.”",
+  "accounts": [
+    {
+      "bank": "BCA",
+      "number": "572570XXXX",
+      "name": "Pramudya Adinata"
+    },
+    {
+      "bank": "BSI",
+      "number": "451234567XXXXX",
+      "name": "Nawang Sekar Arum"
+    }
+  ],
+  "giftName": "Nawang Sekar Arum",
+  "giftAddress": "Summarecon, Cluster Bluebell No. 11, Harapan Mulya, Kec. Medan Satria, Kota Bekasi 17143",
+  "giftWhatsApp": "",
+  "giftRegistry": [
+    {
+      "image": "",
+      "title": "Lemari",
+      "price": "Rp799.000"
+    },
+    {
+      "image": "",
+      "title": "Dispenser",
+      "price": "Rp999.000"
+    },
+    {
+      "image": "",
+      "title": "Handuk",
+      "price": "Rp249.000"
+    }
+  ],
+  "musicSrc": "/template-media/joglo/youre-still-the-one.mp3",
+  "musicTitle": "You're Still The One",
+  "brand": "Usai Menanti",
+  "monogram": "N & P",
+  "bismillah": "Bismillahirrahmanirrahim",
+  "salam": "Assalamu'alaikum Warahmatullahi Wabarakatuh",
+  "turutMengundang": [
+    "Keluarga Besar Mempelai Pria",
+    "Keluarga Besar Mempelai Wanita"
+  ],
+  "info": [
+    {
+      "title": "Kehadiran",
+      "text": "Mohon hadir 15 menit sebelum acara dimulai."
+    },
+    {
+      "title": "Konfirmasi",
+      "text": "Mohon konfirmasi kehadiran melalui form RSVP di bawah."
+    },
+    {
+      "title": "Hadiah",
+      "text": "Doa restu Anda adalah hadiah terindah bagi kami. Bila ingin berbagi, informasinya ada di bagian Wedding Gift."
+    }
+  ],
+  "maxGuests": 4,
+  "t": {
+    "kepada": "Kepada Yth.",
+    "sampul": "Tanpa mengurangi rasa hormat, kami mengundang anda untuk menghadiri acara pernikahan kami.",
+    "rsvpIntro": "Bagi tamu undangan yang akan hadir, silakan kirimkan konfirmasi kehadiran melalui form berikut.",
+    "syukur": "Thank You For Your Attendance",
+    "syukurIsi": "Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir di hari bahagia kami.",
+    "selesai": "Acara telah berlangsung. Terima kasih atas doa dan kehadiran Anda."
+  },
+  "musicStart": 3
+}

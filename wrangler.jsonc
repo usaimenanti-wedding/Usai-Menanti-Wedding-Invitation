@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kisah-berdua",
+  "main": "workers/site.mjs",
+  "compatibility_date": "2026-12-21",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".output/public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/commerce/*", "/v1.0/*", "/robots.txt", "/sitemap.xml"],
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "COMMERCE_COORDINATOR", "class_name": "CommerceCoordinator" }],
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["CommerceCoordinator"] }],
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "vars": {
+    "DATA_REPOSITORY": "supabase",
+    "COMMERCE_REPOSITORY": "supabase",
+    "PAYMENT_MODE": "midtrans-sandbox",
+  },
+  "observability": { "enabled": false },
+}

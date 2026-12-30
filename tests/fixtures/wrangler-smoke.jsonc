@@ -1,0 +1,16 @@
+{
+  "name": "kisah-berdua-local-smoke",
+  "main": "workers-smoke.mjs",
+  "compatibility_date": "2026-12-21",
+  "compatibility_flags": ["nodejs_compat"],
+  "durable_objects": {
+    "bindings": [{ "name": "COMMERCE_COORDINATOR", "class_name": "SmokeCoordinator" }],
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["SmokeCoordinator"] }],
+  "vars": {
+    "DATA_REPOSITORY": "supabase",
+    "COMMERCE_REPOSITORY": "supabase",
+    "PAYMENT_MODE": "mock",
+    "COMMERCE_ORIGIN": "https://wedding.example.test",
+  },
+}

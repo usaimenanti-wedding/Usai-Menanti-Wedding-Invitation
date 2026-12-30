@@ -1,0 +1,21 @@
+# Copy privately to .dev.vars for wrangler dev; never commit the filled file.
+# Use an actual workers.dev origin for deployment. Local preview may add its origin below.
+COMMERCE_ORIGIN=https://kisah-berdua.YOUR-SUBDOMAIN.workers.dev
+APP_ALLOWED_ORIGINS=http://localhost:8787
+DATA_REPOSITORY=supabase
+COMMERCE_REPOSITORY=supabase
+PAYMENT_MODE=midtrans-sandbox
+SUPABASE_URL=
+SUPABASE_SECRET_KEY=
+APP_ADMIN_IDS=
+SUPABASE_ADMIN_EMAILS=
+MIDTRANS_SERVER_KEY=
+MIDTRANS_SIGNATURE_SECRET_KEY=
+MIDTRANS_BI_PARTNER_ID=
+MIDTRANS_BI_PUBLIC_KEY=
+MIDTRANS_MERCHANT_ID=
+R2_ACCOUNT_ID=
+R2_ACCESS_KEY_ID=
+R2_SECRET_ACCESS_KEY=
+R2_BUCKET=
+R2_PUBLIC_BASE_URL=

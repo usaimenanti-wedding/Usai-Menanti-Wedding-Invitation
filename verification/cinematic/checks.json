@@ -1,0 +1,11 @@
+{
+  "typecheck": "pass",
+  "build": "pass",
+  "tests_passed": 18,
+  "legacy_component_identical_to_pre_cinematic": true,
+  "cinematic_position": 3,
+  "distinct_template_ids": [
+    "pinvite-diani",
+    "pinvite-diani-cinematic"
+  ]
+}

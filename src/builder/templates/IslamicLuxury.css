@@ -1,0 +1,707 @@
+/* Sakinah Melayu — emerald, parchment and fine songket geometry. */
+.sakinah-melayu {
+  --sm-green: #123d32;
+  --sm-forest: #1b5142;
+  --sm-gold: var(--kb-palette-light, #c5a46d);
+  --sm-paper: #f7f3ea;
+  --sm-ink: #292824;
+  container-type: inline-size;
+  -webkit-font-smoothing: antialiased;
+}
+.sakinah-melayu :where(h1, h2, h3) {
+  text-wrap: balance;
+  font-weight: 400;
+}
+.sakinah-melayu :where(button, a) {
+  -webkit-tap-highlight-color: transparent;
+}
+.sakinah-melayu button {
+  cursor: pointer;
+}
+.sakinah-melayu button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.sakinah-melayu :where(button, a, input, textarea, select):focus-visible {
+  outline: 2px solid var(--sm-gold);
+  outline-offset: 5px;
+}
+.sakinah-melayu .sm-section {
+  padding: clamp(64px, 8cqi, 120px) clamp(24px, 6cqi, 80px);
+  scroll-margin-top: 24px;
+}
+.sakinah-melayu .sm-section-inner {
+  max-width: 1040px;
+}
+.sakinah-melayu .sm-section :where(p.text-xs, div.whitespace-pre-line) {
+  font-size: 14px;
+  line-height: 1.9;
+}
+.sakinah-melayu .sm-section :where(a, button) {
+  min-height: 44px;
+}
+.sakinah-melayu .sm-section :where(.text-\[10px\], .text-\[11px\]) {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+}
+.sakinah-melayu .sm-section :where(.text-\[9px\]) {
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+.sakinah-melayu .sm-eyebrow {
+  display: block;
+  font-size: 10px;
+  line-height: 1.8;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #80633c;
+}
+.sakinah-melayu .sm-eyebrow.sm-on-dark {
+  color: var(--sm-gold);
+}
+.sakinah-melayu .sm-songket {
+  width: 180px;
+  stroke: currentColor;
+  stroke-width: 0.65;
+}
+.sakinah-melayu .sm-pattern {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0.045;
+  color: var(--sm-gold);
+}
+.sakinah-melayu .sm-pattern svg:first-child {
+  position: absolute;
+  top: -40px;
+  left: -80px;
+  width: 350px;
+}
+.sakinah-melayu .sm-pattern svg:last-child {
+  position: absolute;
+  bottom: -110px;
+  right: -100px;
+  width: 440px;
+}
+.sakinah-melayu .sm-cover {
+  background: var(--sm-green);
+  color: var(--sm-ink);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: clamp(24px, 4cqi, 56px);
+  display: grid;
+  align-items: center;
+}
+.sakinah-melayu .sm-cover > .sm-pattern {
+  opacity: 0.045;
+}
+.sakinah-melayu .sm-cover-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 53fr 47fr;
+  width: min(1160px, 100%);
+  margin: auto;
+  background: var(--sm-paper);
+  box-shadow: 0 24px 90px #051f2438;
+}
+.sakinah-melayu .sm-cover-photo {
+  position: relative;
+  min-width: 0;
+  min-height: 600px;
+  align-self: stretch;
+  overflow: hidden;
+}
+.sakinah-melayu .sm-cover-photo :is(img, video) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 48% 45%;
+}
+.sakinah-melayu .sm-cover-photo:after {
+  content: "";
+  position: absolute;
+  inset: 16px;
+  border: 1px solid #fffefa70;
+  pointer-events: none;
+}
+.sakinah-melayu .sm-photo-caption {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  display: grid;
+  gap: 10px;
+  padding: 64px 36px 38px;
+  color: #fffefa;
+  text-align: left;
+  background: linear-gradient(transparent, #0b2c27c9);
+}
+.sakinah-melayu .sm-photo-caption span {
+  font-size: 9px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.sakinah-melayu .sm-photo-caption em {
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: clamp(26px, 3cqi, 38px);
+  line-height: 1.1;
+}
+.sakinah-melayu .sm-cover-copy {
+  position: relative;
+  text-align: center;
+  min-width: 0;
+  padding: 32px clamp(28px, 4cqi, 56px) 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.sakinah-melayu .sm-cover-masthead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #123d3226;
+}
+.sakinah-melayu .sm-cover-masthead .sm-songket {
+  width: 28px;
+  color: #977747;
+}
+.sakinah-melayu .sm-cover-masthead .sm-eyebrow {
+  font-size: 9px;
+  letter-spacing: 0.2em;
+}
+.sakinah-melayu .sm-bismillah {
+  font-family: "Noto Naskh Arabic", "Amiri", serif;
+  font-size: 24px;
+  line-height: 1.8;
+  color: #977747;
+  margin: 0 0 20px;
+}
+.sakinah-melayu .sm-cover-names {
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: clamp(38px, 4.4cqi, 58px);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+  margin: 0;
+  color: var(--sm-green);
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+.sakinah-melayu .sm-cover-names span {
+  display: block;
+}
+.sakinah-melayu .sm-cover-names em {
+  display: block;
+  font-size: 0.48em;
+  font-weight: 400;
+  line-height: 1.65;
+  color: #977747;
+}
+.sakinah-melayu .sm-cover-date {
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  margin: 24px 0;
+  color: #59645c;
+}
+.sakinah-melayu .sm-cover-recipient {
+  width: 100%;
+  padding-top: 20px;
+  border-top: 1px solid #123d3226;
+}
+.sakinah-melayu .sm-cover-recipient [data-guest-recipient] > div:first-child {
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  color: #59645c;
+}
+.sakinah-melayu .sm-cover-recipient [data-guest-recipient] > div:last-child {
+  font-family: var(--font-serif, Georgia, serif);
+  font-weight: 400;
+  font-size: 24px;
+  color: var(--sm-green);
+}
+.sakinah-melayu .sm-cover-recipient p {
+  max-width: 290px;
+  margin: 12px auto 22px;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #59645c;
+}
+.sakinah-melayu .sm-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 50px;
+  padding: 14px 24px;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  transition:
+    background 0.25s,
+    transform 0.25s;
+}
+.sakinah-melayu .sm-button:hover {
+  transform: translateY(-2px);
+}
+.sakinah-melayu .sm-button-gold {
+  background: var(--sm-gold);
+  color: var(--sm-green);
+}
+.sakinah-melayu .sm-button-green {
+  background: var(--sm-green);
+  color: var(--sm-paper);
+}
+.sakinah-melayu .sm-intro-layout {
+  display: grid;
+  grid-template-columns: 5fr 4fr;
+  gap: clamp(40px, 7cqi, 100px);
+  align-items: center;
+}
+.sakinah-melayu .sm-intro-photo {
+  position: relative;
+  padding: 0 0 30px;
+  margin: 0;
+}
+.sakinah-melayu .sm-intro-photo:after {
+  content: "";
+  position: absolute;
+  inset: 24px -20px 8px 24px;
+  border: 1px solid #c5a46d80;
+  z-index: -1;
+}
+.sakinah-melayu .sm-intro-photo img {
+  aspect-ratio: 5/6;
+  width: 100%;
+  object-fit: cover;
+}
+.sakinah-melayu .sm-intro-photo span {
+  display: block;
+  text-align: left;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding-top: 18px;
+  color: #80633c;
+}
+.sakinah-melayu .sm-intro-copy {
+  text-align: left;
+}
+.sakinah-melayu .sm-opening > .sm-pattern {
+  display: none;
+}
+.sakinah-melayu .sm-intro-names {
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: clamp(36px, 4.2cqi, 56px);
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  color: var(--sm-green);
+  margin: 22px 0 32px;
+  overflow-wrap: anywhere;
+}
+.sakinah-melayu .sm-intro-names em {
+  display: block;
+  font-size: 0.55em;
+  font-style: italic;
+  color: #977747;
+  line-height: 1.5;
+}
+.sakinah-melayu .sm-salam {
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: 20px;
+  line-height: 1.5;
+  color: var(--sm-green);
+}
+.sakinah-melayu .sm-intro-description {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #59645c;
+  max-width: 420px;
+  margin-top: 18px;
+}
+.sakinah-melayu .sm-date-line {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #123d3226;
+  padding-top: 24px;
+  margin-top: 26px;
+  color: var(--sm-green);
+  font-size: 13px;
+}
+.sakinah-melayu .sm-text-link {
+  display: inline-flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 18px;
+  font-size: 12px;
+  color: var(--sm-green);
+  border-bottom: 1px solid #c5a46d80;
+}
+.sakinah-melayu .sm-ayat {
+  max-width: 860px;
+  margin-inline: auto;
+  line-height: 2.25;
+  font-size: clamp(24px, 3.2cqi, 36px);
+  letter-spacing: 0;
+}
+.sakinah-melayu .sm-section-heading {
+  text-align: center;
+  margin-bottom: 56px;
+}
+.sakinah-melayu .sm-section-heading h2 {
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: clamp(32px, 4cqi, 48px);
+  line-height: 1.2;
+  color: var(--sm-green);
+  margin: 16px 0;
+}
+.sakinah-melayu .sm-section-heading p {
+  max-width: 440px;
+  margin: auto;
+  font-size: 14px;
+  line-height: 1.85;
+  color: #59645c;
+}
+.sakinah-melayu .sm-portrait {
+  width: min(100%, 300px);
+  aspect-ratio: 4/5;
+}
+.sakinah-melayu .sm-profile-name {
+  max-width: 400px;
+  margin-inline: auto;
+}
+.sakinah-melayu .sm-stories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+.sakinah-melayu .sm-story {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  border-top: 1px solid #123d3226;
+  padding: 28px 0 0;
+  text-align: left;
+}
+.sakinah-melayu .sm-story-number {
+  font-family: var(--font-serif, Georgia, serif);
+  font-style: italic;
+  font-size: 44px;
+  color: #977747;
+  line-height: 1;
+}
+.sakinah-melayu .sm-story h3 {
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: 26px;
+  color: var(--sm-green);
+  margin: 0 0 14px;
+}
+.sakinah-melayu .sm-story p {
+  font-size: 14px;
+  line-height: 1.95;
+  color: #59645c;
+}
+.sakinah-melayu .sm-couple-section .grid {
+  column-gap: clamp(48px, 10cqi, 160px);
+  max-width: 860px;
+  margin: auto;
+}
+.sakinah-melayu .sm-couple-section .grid > div:nth-child(2) {
+  padding-top: 72px;
+}
+.sakinah-melayu .sm-event-title {
+  font-size: clamp(34px, 4.5cqi, 52px);
+  max-width: 620px;
+  margin-inline: auto;
+}
+.sakinah-melayu .sm-countdown {
+  max-width: 480px;
+  margin-inline: auto;
+}
+.sakinah-melayu .sm-countdown > div > div:first-child {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.2;
+  border-radius: 2px;
+  border-color: #c5a46d60;
+  background: transparent;
+}
+.sakinah-melayu .sm-event-card {
+  border-radius: 2px;
+  padding: 40px 32px;
+  text-align: left;
+  background: transparent;
+  height: 100%;
+}
+.sakinah-melayu .sm-event-card :is(p, .text-xs) {
+  font-size: 13px;
+  line-height: 1.8;
+}
+.sakinah-melayu .sm-event-card a {
+  border-radius: 3px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+.sakinah-melayu .sm-gallery-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 16px;
+  align-items: start;
+}
+.sakinah-melayu .sm-gallery-grid > div:first-child {
+  grid-row: span 2;
+}
+.sakinah-melayu .sm-gallery-grid > div:first-child img {
+  aspect-ratio: 3/5;
+}
+.sakinah-melayu .sm-gallery-grid > div:nth-child(4) {
+  grid-column: 2 / 4;
+}
+.sakinah-melayu .sm-gallery-grid > div:nth-child(4) img {
+  aspect-ratio: 2.75;
+  object-position: 50% 25%;
+}
+.sakinah-melayu .sm-gallery-grid img {
+  aspect-ratio: 3/4;
+  object-fit: cover;
+}
+.sakinah-melayu .sm-lightbox-controls {
+  position: absolute;
+  bottom: max(20px, env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  color: var(--sm-paper);
+  font-size: 13px;
+}
+.sakinah-melayu .sm-lightbox-controls button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #c5a46d80;
+  border-radius: 50%;
+}
+.sakinah-melayu .sm-rsvp-public {
+  padding: 64px 24px;
+}
+.sakinah-melayu .sm-rsvp-public p {
+  font-size: 14px;
+  color: #59645c;
+}
+.sakinah-melayu .sm-field-label {
+  display: block;
+  font-size: 12px;
+  line-height: 1.6;
+  font-weight: 500;
+  color: var(--sm-green);
+}
+.sakinah-melayu .sm-field-label :is(input, textarea, select) {
+  display: block;
+  margin-top: 8px;
+  border: 1px solid #123d3226;
+  background: var(--sm-paper);
+  padding: 12px;
+  font-weight: 400;
+  font-size: 14px;
+}
+.sakinah-melayu .sm-demo-note {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #59645c;
+}
+.sakinah-melayu .sm-copy-status {
+  min-height: 24px;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 12px;
+  color: var(--sm-green);
+}
+.sakinah-melayu .sm-nav {
+  position: fixed;
+  z-index: 35;
+  bottom: max(14px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: space-around;
+  width: min(460px, calc(100% - 24px));
+  padding: 7px;
+  border: 1px solid #c5a46d50;
+  border-radius: 12px;
+  background: #fffefaf2;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 10px 40px #123d3226;
+}
+.sakinah-melayu .sm-nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 44px;
+  min-height: 48px;
+  padding: 5px 7px;
+  border-radius: 7px;
+  font-size: 9px;
+  color: #5c6a61;
+  transition:
+    background 0.25s,
+    color 0.25s;
+}
+.sakinah-melayu .sm-nav a[aria-current] {
+  background: var(--sm-green);
+  color: var(--sm-paper);
+}
+.sakinah-melayu .sm-closing {
+  padding-bottom: 150px;
+}
+@container (max-width:700px) {
+  .sakinah-melayu .sm-cover {
+    padding: 0;
+    display: block;
+    background: var(--sm-paper);
+  }
+  .sakinah-melayu .sm-cover-layout {
+    grid-template-columns: 1fr;
+    width: 100%;
+    margin: 0;
+    box-shadow: none;
+  }
+  .sakinah-melayu .sm-cover-photo {
+    min-height: 0;
+    height: clamp(240px, 70cqi, 340px);
+  }
+  .sakinah-melayu .sm-cover-photo :is(img, video) {
+    object-position: 50% 38%;
+  }
+  .sakinah-melayu .sm-cover-photo:after {
+    inset: 12px;
+  }
+  .sakinah-melayu .sm-photo-caption {
+    padding: 50px 26px 32px;
+  }
+  .sakinah-melayu .sm-photo-caption span {
+    font-size: 8px;
+  }
+  .sakinah-melayu .sm-photo-caption em {
+    font-size: 26px;
+  }
+  .sakinah-melayu .sm-cover-copy {
+    width: calc(100% - 32px);
+    margin: -18px auto 0;
+    padding: 24px 24px max(30px, env(safe-area-inset-bottom));
+    background: var(--sm-paper);
+    z-index: 2;
+  }
+  .sakinah-melayu .sm-cover-masthead {
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+  }
+  .sakinah-melayu .sm-cover-masthead .sm-songket {
+    width: 24px;
+  }
+  .sakinah-melayu .sm-bismillah {
+    font-size: 21px;
+    margin-bottom: 12px;
+  }
+  .sakinah-melayu .sm-cover-names {
+    font-size: clamp(32px, 10cqi, 46px);
+    line-height: 1.08;
+  }
+  .sakinah-melayu .sm-cover-names em {
+    line-height: 1.4;
+  }
+  .sakinah-melayu .sm-cover-date {
+    margin: 18px 0;
+    font-size: 10px;
+  }
+  .sakinah-melayu .sm-cover-recipient {
+    padding-top: 16px;
+  }
+  .sakinah-melayu .sm-cover-recipient [data-guest-recipient] > div:last-child {
+    font-size: 23px;
+  }
+  .sakinah-melayu .sm-cover-recipient p {
+    font-size: 11px;
+    margin: 10px auto 18px;
+  }
+  .sakinah-melayu .sm-section [class~="md:grid-cols-2"] {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+  .sakinah-melayu .sm-intro-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .sakinah-melayu .sm-intro-photo {
+    max-width: none;
+    width: calc(100% - 16px);
+  }
+  .sakinah-melayu .sm-intro-photo img {
+    aspect-ratio: 5/4;
+  }
+  .sakinah-melayu .sm-intro-photo:after {
+    inset: 18px -16px 10px 18px;
+  }
+  .sakinah-melayu .sm-intro-copy {
+    text-align: left;
+  }
+  .sakinah-melayu .sm-intro-names {
+    font-size: clamp(36px, 11cqi, 48px);
+  }
+  .sakinah-melayu .sm-couple-section .grid > div:nth-child(2) {
+    padding-top: 0;
+  }
+  .sakinah-melayu .sm-stories {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .sakinah-melayu .sm-story {
+    grid-template-columns: 40px 1fr;
+    gap: 18px;
+    padding: 28px 0;
+  }
+  .sakinah-melayu .sm-story-number {
+    font-size: 32px;
+  }
+  .sakinah-melayu .sm-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .sakinah-melayu .sm-gallery-grid > div:first-child {
+    grid-row: auto;
+    grid-column: 1 / -1;
+  }
+  .sakinah-melayu .sm-gallery-grid > div:first-child img {
+    aspect-ratio: 4/3;
+  }
+  .sakinah-melayu .sm-gallery-grid > div:nth-child(4) {
+    grid-column: 1 / -1;
+  }
+  .sakinah-melayu .sm-gallery-grid > div:nth-child(4) img {
+    aspect-ratio: 2;
+  }
+  .sakinah-melayu .sm-section-heading {
+    margin-bottom: 40px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sakinah-melayu * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+.sakinah-melayu > .fixed:has(audio) {
+  bottom: 96px;
+}

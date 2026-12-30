@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="301 190 900 1200" fill="none" role="img" aria-label="Gunungan Sekar Pendopo">
+  <g stroke="#C9B47D" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M751 265 C724 338 655 424 584 519 C483 654 393 805 382 957 C371 1082 472 1207 611 1229 H891 C1030 1207 1131 1082 1120 957 C1109 805 1019 654 918 519 C847 424 778 338 751 265 Z"/>
+    <path d="M751 439 V1229 M751 608 L860 721 M751 711 L597 853 M751 800 L965 993 M751 905 L544 1027"/>
+    <path d="M682 1155 V1020 C682 976 711 941 751 941 C791 941 820 976 820 1020 V1155"/>
+    <path d="M513 1155 H989 M611 1229 V1315 H891 V1229"/>
+  </g>
+</svg>

@@ -1,0 +1,246 @@
+{
+  "slug": "ivory-botanical",
+  "guestName": "Tamu Undangan",
+  "groom": "Raka",
+  "bride": "Alya",
+  "groomFull": "Raka Aditya Pratama, S.T.",
+  "brideFull": "Alya Putri Maharani, S.Pd.",
+  "groomParents": "Putra dari\nBapak Hendra Pratama\n& Ibu Sri Wulandari",
+  "brideParents": "Putri dari\nBapak Bambang Maharani\n& Ibu Dewi Lestari",
+  "groomIg": "raka.pratama",
+  "brideIg": "alya.maharani",
+  "monogram": "A & R",
+  "brand": "#AlyaRaka2027",
+  "dateLong": "28 Februari 2027",
+  "targetDate": "2027-02-28T08:00:00+07:00",
+  "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Alya+%26+Raka&dates=20270228T010000Z/20270228T070000Z&location=Bandung",
+  "coverImage": "/template-media/ivory-botanical/asset-1.jpg",
+  "sideImage": "/template-media/ivory-botanical/asset-7.jpg",
+  "heroImages": [
+    "/template-media/ivory-botanical/asset-2.jpg",
+    "/template-media/ivory-botanical/asset-3.jpg",
+    "/template-media/ivory-botanical/asset-4.jpg"
+  ],
+  "groomPhoto": "/template-media/ivory-botanical/asset-6.jpg",
+  "bridePhoto": "/template-media/ivory-botanical/asset-5.jpg",
+  "gallery": [
+    "/template-media/ivory-botanical/asset-8.jpg",
+    "/template-media/ivory-botanical/asset-9.jpg",
+    "/template-media/ivory-botanical/asset-10.jpg",
+    "/template-media/ivory-botanical/asset-11.jpg",
+    "/template-media/ivory-botanical/asset-12.jpg",
+    "/template-media/ivory-botanical/asset-7.jpg"
+  ],
+  "musicSrc": "",
+  "musicTitle": "Musik",
+  "ayat": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan dari jenismu sendiri.",
+  "ayatRef": "QS. Ar-Rum : 21",
+  "quote": "Bersamamu, hal-hal sederhana terasa seperti rumah.",
+  "stories": [
+    {
+      "title": "Awal bertemu",
+      "text": "Kami bertemu di sebuah seminar pendidikan di Bandung pada 2019. Obrolan singkat soal buku berlanjut jadi kebiasaan saling berkirim kabar setiap hari."
+    },
+    {
+      "title": "Bertumbuh",
+      "text": "Tujuh tahun kami lalui dengan jarak, kesibukan, dan banyak belajar. Dari sana kami tahu, pulang paling nyaman adalah ke satu sama lain."
+    },
+    {
+      "title": "Berjanji",
+      "text": "Pada Oktober 2026, Raka melamar Alya di taman tempat mereka pertama kali berbincang panjang. Alya mengangguk sambil tertawa dan menangis."
+    }
+  ],
+  "akad": {
+    "date": "Minggu, 28 Februari 2027",
+    "time": "08.00 - 10.00 WIB",
+    "venue": "Masjid Al-Hikmah Taman Cempaka",
+    "address": "Jl. Cempaka Raya No. 12, Coblong, Kota Bandung, Jawa Barat 40132",
+    "mapsUrl": "https://maps.google.com/?q=Taman+Cempaka+Bandung"
+  },
+  "resepsi": {
+    "date": "Minggu, 28 Februari 2027",
+    "time": "12.00 - 14.00 WIB",
+    "venue": "Gedung Serbaguna Melati Garden",
+    "address": "Jl. Melati Indah No. 8, Lembang, Kabupaten Bandung Barat, Jawa Barat 40391",
+    "mapsUrl": "https://maps.google.com/?q=Lembang+Bandung"
+  },
+  "info": [
+    {
+      "title": "Kehadiran",
+      "text": "Mohon hadir 15 menit sebelum acara dimulai."
+    },
+    {
+      "title": "Parkir",
+      "text": "Tersedia area parkir di halaman gedung; mohon ikuti arahan petugas."
+    },
+    {
+      "title": "Jumlah tamu",
+      "text": "Undangan berlaku untuk jumlah tamu yang tertera pada konfirmasi RSVP."
+    }
+  ],
+  "turutMengundang": [
+    "Keluarga Besar Bapak Hendra Pratama",
+    "Keluarga Besar Bapak Bambang Maharani",
+    "Rekan Guru SDN Cempaka 3"
+  ],
+  "dresscodeColors": [
+    "#f3ede2",
+    "#e0d3bd",
+    "#c9b79c",
+    "#a68a64",
+    "#8a9a86"
+  ],
+  "photoboothUrl": "",
+  "liveStream": {
+    "date": "Minggu, 28 Februari 2027",
+    "time": "12.00 - 14.00 WIB",
+    "url": ""
+  },
+  "galleryVideoUrl": "",
+  "giftWhatsApp": "",
+  "giftRegistry": [
+    {
+      "image": "",
+      "title": "Set Peralatan Makan",
+      "price": "Rp450.000"
+    },
+    {
+      "image": "",
+      "title": "Rice Cooker 1,8 L",
+      "price": "Rp650.000"
+    },
+    {
+      "image": "",
+      "title": "Sprei Katun Premium",
+      "price": "Rp380.000"
+    }
+  ],
+  "rsvpEndpoint": "",
+  "maxGuests": 4,
+  "wishes": [
+    {
+      "name": "Rina & Fajar",
+      "time": "Contoh",
+      "text": "Selamat menempuh hidup baru, Alya dan Raka. Semoga sakinah, mawaddah, warahmah."
+    },
+    {
+      "name": "Bu Siti",
+      "time": "Contoh",
+      "text": "Barakallahu lakuma. Bahagia selalu ya, Nak."
+    },
+    {
+      "name": "Dewi",
+      "time": "Contoh",
+      "text": "Akhirnya! Turut bahagia banget buat kalian berdua."
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "BCA",
+      "number": "1234567890",
+      "name": "Alya Putri Maharani"
+    },
+    {
+      "bank": "Mandiri",
+      "number": "1300012345678",
+      "name": "Raka Aditya Pratama"
+    }
+  ],
+  "giftName": "Alya Putri Maharani",
+  "giftAddress": "Jl. Dago Asri No. 27, Coblong, Kota Bandung 40135",
+  "t": {
+    "kepada": "Kepada Yth.",
+    "sampul": "Kami menantikan kehadiran Anda di hari bahagia kami.",
+    "buka": "Buka Undangan",
+    "pembuka": "Undangan Pernikahan",
+    "mempelai": "Mempelai",
+    "kisah": "Kisah Kami",
+    "turut": "Turut Mengundang",
+    "tanggal": "Acara Pernikahan",
+    "akad": "Akad",
+    "resepsi": "Resepsi",
+    "simpan": "Simpan di Kalender",
+    "peta": "Lihat Peta",
+    "info": "Informasi",
+    "rsvp": "Konfirmasi Kehadiran",
+    "rsvpIntro": "Mohon konfirmasi kehadiran Anda.",
+    "ucapan": "Ucapan & Doa",
+    "galeri": "Galeri",
+    "hadiah": "Hadiah",
+    "hadiahIntro": "Doa restu Anda sudah cukup. Bila ingin berbagi:",
+    "syukur": "Terima Kasih",
+    "syukurIsi": "Kehadiran dan doa Anda adalah kebahagiaan bagi kami.",
+    "selesai": "Acara telah berlangsung. Terima kasih.",
+    "judul": "Pernikahan",
+    "dresscode": "Warna Busana",
+    "dresscodeIntro": "Kami menganjurkan para tamu mengenakan warna berikut.",
+    "photobooth": "Foto Booth Virtual",
+    "photoboothIntro": "Bagikan kebahagiaan Anda dengan berfoto memakai bingkai kami.",
+    "live": "Siaran Langsung",
+    "liveIntro": "Ikuti acara dari mana saja.",
+    "buka2": "Buka",
+    "tonton": "Tonton",
+    "registry": "Daftar Hadiah",
+    "konfirmasiHadiah": "Konfirmasi Hadiah",
+    "namaPengirim": "Nama pengirim",
+    "ketHadiah": "Keterangan hadiah",
+    "waIntro": "WhatsApp akan terbuka dengan pesan siap kirim. Periksa dulu sebelum mengirim.",
+    "kirimWa": "Buka WhatsApp",
+    "waPesan": "Halo, saya {nama} ingin mengonfirmasi hadiah: {hadiah}",
+    "videoAria": "Video pernikahan",
+    "pria": "Mempelai Pria",
+    "wanita": "Mempelai Wanita",
+    "alamat": "Alamat",
+    "hitung": [
+      "Hari",
+      "Jam",
+      "Menit",
+      "Detik"
+    ],
+    "hitungAria": "Hitung mundur",
+    "salin": "Salin",
+    "tersalin": "Tersalin",
+    "salinGagal": "Tidak dapat menyalin. Salin teks secara manual.",
+    "nama": "Nama",
+    "opsional": "opsional",
+    "kehadiran": "Kehadiran",
+    "hadir": "Hadir",
+    "tidakHadir": "Tidak Hadir",
+    "ragu": "Masih Ragu",
+    "jumlah": "Jumlah tamu",
+    "orang": "Orang",
+    "kirim": "Kirim",
+    "demo": "Mode demo: data hanya tersimpan di perangkat ini.",
+    "menyimpan": "Menyimpan…",
+    "namaWajib": "Nama wajib diisi.",
+    "rsvpOk": "Konfirmasi tersimpan. Terima kasih!",
+    "rsvpOkDemo": "Terima kasih! (Mode demo: hanya tersimpan di perangkat ini.)",
+    "rsvpGagal": "Belum berhasil menyimpan. Coba kirim lagi; isian tetap tersedia.",
+    "belumUcapan": "Belum ada ucapan.",
+    "lebih": "Tampilkan lebih banyak",
+    "ucapanGagal": "Ucapan belum dapat dimuat.",
+    "muatUlang": "Muat ulang",
+    "baruSaja": "baru saja",
+    "tutup": "Tutup ×",
+    "sebelum": "← Sebelumnya",
+    "berikut": "Berikutnya →",
+    "foto": "Foto",
+    "bukaFoto": "Buka foto",
+    "galeriAria": "Galeri foto",
+    "isiAria": "Isi undangan",
+    "sampulAria": "Sampul undangan",
+    "navAria": "Bagian undangan",
+    "musik": "Putar musik",
+    "musikGagal": "Musik belum dapat diputar. Coba tombol musik.",
+    "musikTidak": "Musik tidak tersedia.",
+    "nav": {
+      "awal": "Awal",
+      "mempelai": "Mempelai",
+      "story": "Kisah",
+      "event": "Acara",
+      "rsvp": "Hadir",
+      "gallery": "Galeri",
+      "gift": "Hadiah"
+    }
+  }
+}

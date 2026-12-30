@@ -1,0 +1,75 @@
+{
+  "groom": "Raka",
+  "bride": "Nadia",
+  "groomFull": "Raka Pratama, S.T.",
+  "brideFull": "Nadia Safira, S.Ked.",
+  "groomParents": "Putra dari Bapak Hendra Pratama & Ibu Siti Rahmawati",
+  "brideParents": "Putri dari Bapak Ahmad Fauzi & Ibu Dewi Lestari",
+  "monogram": "R & N",
+  "targetDate": "2027-02-20T08:00:00+07:00",
+  "dateShort": "",
+  "dateLong": "Sabtu, 20 Februari 2027",
+  "heroBgImage": "/template-media/premium-romance/asset-25.jpg",
+  "groomPhoto": "/template-media/premium-romance/asset-26.jpg",
+  "bridePhoto": "/template-media/premium-romance/asset-27.jpg",
+  "gallery": [
+    "/template-media/premium-romance/asset-28.jpg",
+    "/template-media/premium-romance/asset-29.jpg",
+    "/template-media/premium-romance/asset-30.jpg",
+    "/template-media/premium-romance/asset-31.jpg",
+    "/template-media/premium-romance/asset-32.jpg"
+  ],
+  "ayat": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.",
+  "ayatRef": "QS. Ar-Rum: 21",
+  "opening": "Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami. Dengan segala kerendahan hati, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu.",
+  "closingText": "Merupakan kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu kepada kedua mempelai. Atas kehadiran dan doanya, kami ucapkan terima kasih.",
+  "giftNote": "Doa restu Anda adalah hadiah terbaik bagi kami. Bila ingin berbagi tanda kasih, dapat melalui:",
+  "stories": [
+    {
+      "chapter": "2019",
+      "title": "Pertama Bertemu",
+      "text": "Kami bertemu di sebuah kegiatan organisasi kampus di Bandung. Dari obrolan singkat tentang buku dan kopi, tumbuh pertemanan yang hangat."
+    },
+    {
+      "chapter": "2023",
+      "title": "Menyatukan Langkah",
+      "text": "Setelah lulus dan meniti karier masing-masing, kami semakin yakin bahwa perjalanan ini ingin kami lalui bersama."
+    },
+    {
+      "chapter": "2026",
+      "title": "Menuju Halal",
+      "text": "Dengan restu kedua keluarga, kami melangkah ke jenjang pernikahan dan memulai lembaran hidup yang baru."
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Bank BCA",
+      "number": "1234567890",
+      "name": "a.n. Raka Pratama"
+    },
+    {
+      "bank": "Bank Mandiri",
+      "number": "0987654321",
+      "name": "a.n. Nadia Safira"
+    }
+  ],
+  "musicSrc": "",
+  "musicTitle": "",
+  "akadEnd": "2027-02-20T10:00:00+07:00",
+  "resepsiStart": "2027-02-20T11:00:00+07:00",
+  "resepsiEnd": "2027-02-20T14:00:00+07:00",
+  "akad": {
+    "date": "Sabtu, 20 Februari 2027",
+    "time": "08.00 - 10.00 WIB",
+    "venue": "Masjid Al-Hikmah",
+    "address": "Masjid Al-Hikmah, Jl. Dago No. 45, Kota Bandung, Jawa Barat",
+    "mapsUrl": ""
+  },
+  "resepsi": {
+    "date": "Sabtu, 20 Februari 2027",
+    "time": "11.00 - 14.00 WIB",
+    "venue": "Gedung Graha Cempaka",
+    "address": "Gedung Graha Cempaka, Jl. Braga No. 12, Kota Bandung, Jawa Barat",
+    "mapsUrl": ""
+  }
+}

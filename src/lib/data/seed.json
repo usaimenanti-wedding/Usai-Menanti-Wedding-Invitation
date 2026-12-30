@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "demo-user",
+      "email": "user@example.test",
+      "name": "Pengguna Demo",
+      "role": "user",
+      "blocked": false
+    },
+    {
+      "id": "demo-admin",
+      "email": "admin@example.test",
+      "name": "Admin Demo",
+      "role": "admin",
+      "blocked": false
+    }
+  ],
+  "tables": {
+    "invitations": [],
+    "guests": [],
+    "rsvp_responses": [],
+    "wishes": [],
+    "invitation_views": [],
+    "profiles": [],
+    "site_content": [],
+    "user_roles": []
+  }
+}

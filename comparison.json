@@ -1,0 +1,230 @@
+[
+  {
+    "file": "src/.DS_Store",
+    "status": "main-only"
+  },
+  {
+    "file": "src/builder/.DS_Store",
+    "status": "main-only"
+  },
+  {
+    "file": "src/builder/RenderElement.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/builder/editor/FreeItem.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/builder/editor/RightPanel.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/builder/icons.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/builder/registry.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/builder/store.ts",
+    "status": "changed"
+  },
+  {
+    "file": "src/builder/templates/PinviteDelia.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/builder/templates/PinviteDiani.tsx",
+    "status": "main-only"
+  },
+  {
+    "file": "src/builder/templates.ts",
+    "status": "changed"
+  },
+  {
+    "file": "src/builder/types.ts",
+    "status": "changed"
+  },
+  {
+    "file": "src/components/BrandLogo.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/components/FloatingWA.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/components/Hero.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/components/SiteNav.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/components/Templates.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/components/admin/AccessToggle.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/components/admin/AdminGate.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/integrations/lovable/index.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/integrations/supabase/auth-attacher.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/integrations/supabase/auth-middleware.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/integrations/supabase/client.server.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/integrations/supabase/client.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/integrations/supabase/cron-auth.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/integrations/supabase/previewAuthStorage.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/integrations/supabase/types.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/admin.functions.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/adminHooks.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/api.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/catalog.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/contentFields.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/editorSync.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/guestCover.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/hooks.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/messages.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/public.functions.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/siteContent.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/lib/kb/types.ts",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routeTree.gen.ts",
+    "status": "changed"
+  },
+  {
+    "file": "src/routes/$slug.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routes/$slug_.$guest.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routes/__root.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/routes/admin.editor.$id.tsx",
+    "status": "main-only"
+  },
+  {
+    "file": "src/routes/admin.index.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/routes/admin.landing.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routes/admin.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routes/admin.users.$id.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routes/admin.users.index.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routes/admin.workspace.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routes/admin_.editor.$id.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routes/auth.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routes/index.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/routes/templates.$slug.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routes/templates.index.tsx",
+    "status": "research-only"
+  },
+  {
+    "file": "src/routes/u.$slug.tsx",
+    "status": "changed"
+  },
+  {
+    "file": "src/start.ts",
+    "status": "changed"
+  }
+]
